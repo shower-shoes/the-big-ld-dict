@@ -1,0 +1,56 @@
+.DEFAULT_GOAL := open
+
+PREFIX ?= $(HOME)/.global
+prefix := $(DESTDIR)$(PREFIX)
+SUDOCODE_REMOTE ?= https://github.com/thedynamiclinker/sudocode.git
+DICT_SOURCE ?= $(firstword $(wildcard \
+	../sudocode/usr/share/dict ../sudocode/compilation/usr/share/dict \
+	../../*/sudocode/usr/share/dict ../../*/sudocode/compilation/usr/share/dict))
+OPEN ?= xdg-open
+PYTHON ?= python3
+PANDOC ?= pandoc
+LATEXMK ?= latexmk
+PDF := build/dictionary.pdf
+install_dir := $(prefix)/share/the-big-ld-dict
+install_pdf := $(install_dir)/$(notdir $(PDF))
+
+.PHONY: compilation build open install develop clean uninstall
+compilation:
+	@set -eu; \
+	if [ -d compilation ]; then exit 0; fi; \
+	temporary=$$(mktemp -d compilation.tmp.XXXXXX); \
+	trap 'rm -rf -- "$$temporary"' EXIT; \
+	trap 'exit 1' HUP INT TERM; \
+	source="$(DICT_SOURCE)"; \
+	if [ -z "$$source" ]; then \
+		GIT_TERMINAL_PROMPT=$${GIT_TERMINAL_PROMPT:-0} git clone --depth=1 --filter=blob:none --sparse -- "$(SUDOCODE_REMOTE)" "$$temporary/sudocode"; \
+		git -C "$$temporary/sudocode" sparse-checkout set usr/share/dict compilation/usr/share/dict; \
+		source="$$temporary/sudocode/usr/share/dict"; \
+		if [ ! -d "$$source" ]; then source="$$temporary/sudocode/compilation/usr/share/dict"; fi; \
+	fi; \
+	if [ ! -d "$$source" ]; then printf 'Dictionary source directory missing: %s\n' "$$source" >&2; exit 1; fi; \
+	cp -a -- "$$source" "$$temporary/dict"; \
+	mv -nT -- "$$temporary/dict" compilation; \
+	test -d compilation
+
+build: compilation
+	@mkdir -p build
+	$(PYTHON) assemble.py compilation build/entries.md build/unresolved-links.md
+	$(PANDOC) --from=markdown-raw_html --to=latex --top-level-division=chapter --lua-filter=atomic.lua --output=build/entries.tex build/entries.md
+	$(LATEXMK) -lualatex -interaction=nonstopmode -halt-on-error -outdir=build dictionary.tex
+
+open: build
+	@$(OPEN) "$(PDF)"
+
+install: build
+	install -DT -m 644 "$(PDF)" "$(install_pdf)"
+
+develop: build
+	install -d "$(install_dir)"
+	ln -sfnT "$(abspath $(PDF))" "$(install_pdf)"
+
+clean:
+	rm -rf -- build
+
+uninstall:
+	rm -f -- "$(install_pdf)"
