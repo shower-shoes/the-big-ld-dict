@@ -72,8 +72,9 @@ def assemble(root, output, report):
                 candidates = resolve(reference, article, entries, filenames)
                 if len(candidates) == 1:
                     target = candidates[0]
-                    attributes = "{.atomic}" if target.startswith("atomic/") else ""
-                    return f"[{label}](#{entries[target]}){attributes}"
+                    if target.startswith("atomic/"):
+                        return f"[{label}]{{.atomic-reference}}"
+                    return f"[{label}](#{entries[target]})"
                 unresolved[(reference, tuple(candidates))].add(article.as_posix())
                 return label
 

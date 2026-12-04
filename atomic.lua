@@ -8,14 +8,14 @@ function Span(span)
   if span.classes:includes('atomic') then
     return latex_command(span.content, 'dictionaryatomic')
   end
+  if span.classes:includes('atomic-reference') then
+    return latex_command(span.content, 'dictionaryword')
+  end
 end
 
 function Link(link)
   if link.target:match('^#dict%-%d+$') then
     link.content = latex_command(link.content, 'dictionaryword')
-    if link.classes:includes('atomic') then
-      return latex_command(link.content, 'dictionaryatomiclink')
-    end
     return link
   end
 end
