@@ -25,6 +25,20 @@
 \definecolor{dictionaryblue}{HTML}{0046AA}
 \definecolor{linkred}{HTML}{820000}
 \DeclareRobustCommand{\dictionaryatomic}[1]{\textcolor{dictionaryblue}{#1}}
+\DeclareRobustCommand{\dictionaryword}[1]{%
+  \textcolor{linkred}{[}\dictionaryatomic{#1}\textcolor{linkred}{]}%
+}
+
+\DeclareRobustCommand{\dictionaryatomiclink}[1]{%
+  \leavevmode
+  % Some readers scroll on a same-page GoTo. Unknown named actions have no effect.
+  \pdfextension startlink attr{/Border [0 0 0] /H /N} user{%
+    /Subtype /Link /A << /S /Named /N /NoOp >>%
+  }\relax
+  #1%
+  \pdfextension endlink\relax
+}
+
 \hypersetup{colorlinks=true,allcolors=linkred,pdftitle={The Big LD Dict}}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{4pt plus 2pt}
