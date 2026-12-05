@@ -11,6 +11,7 @@ PYTHON ?= python3
 PANDOC ?= pandoc
 LATEXMK ?= latexmk
 PDF := build/dictionary.pdf
+ROOT_PDF := $(CURDIR)/the-big-ld-dict.pdf
 install_dir := $(prefix)/share/the-big-ld-dict
 install_pdf := $(install_dir)/$(notdir $(PDF))
 
@@ -40,7 +41,8 @@ build: compilation
 	$(LATEXMK) -lualatex -interaction=nonstopmode -halt-on-error -outdir=build dictionary.tex
 
 open: build
-	@$(OPEN) "$(PDF)"
+	cp -- "$(PDF)" "$(ROOT_PDF)"
+	@$(OPEN) "$(ROOT_PDF)"
 
 install: build
 	install -DT -m 644 "$(PDF)" "$(install_pdf)"
