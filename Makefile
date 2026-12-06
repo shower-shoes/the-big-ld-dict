@@ -41,10 +41,10 @@ build: compilation
 	$(LATEXMK) -lualatex -interaction=nonstopmode -halt-on-error -outdir=build dictionary.tex
 
 pdf: build
-
-open open-pdf: pdf
 	cp -- "$(PDF)" "$(ROOT_PDF)"
 	@$(OPEN) "$(ROOT_PDF)"
+
+open open-pdf: pdf
 
 install: build
 	install -DT -m 644 "$(PDF)" "$(install_pdf)"
