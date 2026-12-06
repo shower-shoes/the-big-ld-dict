@@ -1,0 +1,114 @@
+#!/usr/bin/env bash
+
+# deps: /boot/asm
+
+# picking up from where
+#
+# /boot/asm left off...
+
+lordylordydaddysforty -f --verbose << "EOF"
+
+thing: atomic concept.
+
+place: atomic concept.
+
+every: atomic concept.
+
+world: every place.
+
+everything: every thing.
+
+---
+
+# name
+
+word: atomic concept.
+
+call: atomic concept.
+
+self: atomic concept.
+
+name: word self call thing.
+
+---
+
+# here
+
+not: atomic concept.
+
+this: atomic concept.
+
+that: not this.
+
+here: this place.
+
+there: not here.
+
+---
+
+# now
+
+time: atomic concept.
+
+now: this time.
+
+then: that time.
+
+later: after 
+
+---
+
+# what
+
+what: atomic concept.
+
+where: what place.
+
+who: what person.
+
+when: what time.
+
+---
+
+# physical
+
+is: atomic concept.
+
+physical: everything. everything is physical.
+
+universe: every world.
+
+---
+
+# digital
+
+0: atomic concept.
+
+1: atomic concept.
+
+and: atomic concept.
+
+digital: 0 and 1
+
+digital place: (everything is digital) place
+
+digital world: (everything is digital) world
+
+---
+
+# digital world
+
+thing: "file"
+
+place: (physical world) atomic concept. (digital world) a directory.
+
+unix: a strange culture based on principles like "everything is a thing" (!) even places.
+
+space: places with no opinion about where you go.
+
+time: places with one opinion about where you go.
+
+flow: a kind of space that's also a kind of time.
+
+path: a list of places.
+

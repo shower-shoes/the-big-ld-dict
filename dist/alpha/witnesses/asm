@@ -1,0 +1,73 @@
+#!/bin/sh
+
+lord << "EOF"
+
+@                       # at
+
+                        # is
+
+@ @                     # @ is at
+
+. @                     # . is at
+
+- @                     # - is at
+
+| @                     # | is at
+
+! @                     # ! is at
+
+: @                     # : is at
+
+:  : :
+    ERR
+
+': ' :' :'
+    ERR
+
+(: ) :( :)
+    ERR
+
+                        # (the universe thinks for a moment)
+
+(. :|): (.: |)          # (this is name that) name is (this name is that)
+    ERR
+
+. :|: .: |              # (. :|): (.: |)
+    ^C
+
+                        # (the universe thinks for a moment)
+
+::   :                  # :(: ) ( :)
+                        # mean of ': ' is ' :'
+                        # mean of 'mean is' is 'is mean'
+                        # (a: b) mean (a mean is b)
+                        # (a: b) mean (a mean is b)
+                        # (a is name of b mean b is mean of a)
+
+# ---
+
+# (we may now proceed with the universe)
+
+# ---
+
+atom: @                 # @ name is atom
+
+thing: :(.|-)
+
+place: .(.|-)
+
+!: - (
+   |
+   .
+)       # ! meaning is "other than (that & this)
+        # aka, the universal or logical negation
+
+not: !
+
+# ...(
+#   everything above may now be treated as built-in
+#   which we will call atomic in the outer universe
+# )...
+
+goto /boot/univ
+EOF
