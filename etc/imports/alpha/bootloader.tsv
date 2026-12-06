@@ -2,9 +2,11 @@ become	change to
 force	cause thing change move
 matter	physical stuff
 becomes	does become
-container	thing with inside place to put thing
+container	thing that have things inside
+container	thing that can have things inside
 enter	go into
-body	whole physical thing with a boundary and parts
+body	whole thing
+body	physical thing with parts
 nearer	more near
 nearest	most near
 touch	get signal when body and thing at same place
@@ -13,22 +15,23 @@ sets	gives or makes a rule or many set
 setting	set state or rule
 flows	does flow
 running	in act of run
-wave	pattern move through thing or place
+wave	when stuff go up and down
 hole	place in or through thing with nothing of that thing
 area	measure of space on surface or some place
-world	much place together with distinct boundary or every place at scale
+world	every place
+world	many places together
 sound	wave of move through matter
 liquid	matter with same amount and shape of place it is in
 bits	very small parts
 real	is in world
 digital-place	place in digital world
 sense	body get signal of world
-loud	more sound
+loud	big sound
 environment	world around one at place and time
 fresh	new or near first time in form
 drink	take liquid into body
 quiet	little sound
-really	is real or very
+really	very true or big amount
 sensation	what sense
 hear	sense sound from thing
 piece	part cut or broken from whole
@@ -46,15 +49,15 @@ life	physical system that keep itself going and can make more such system
 digital-thing	thing kept as digital marks
 ring-0	processor mode with full system privilege
 drops	many drop
-living	life now
+living	have life
 paper	thin thing to write on
 alive	living
 programs	many program
 interrupt	signal that causes processor keep state and run other program
 live	be alive
-dead	was alive and cannot live again
+dead	living before but not now
 home	place one often live and can keep things
-die	become dead
+die	get dead
 shell	program to read command and run program or act on file or setting
 unix	system that lets many kinds of thing act as file
 bootloader	program started by firmware to load next system program and give control to it
