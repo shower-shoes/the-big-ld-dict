@@ -15,7 +15,7 @@ ROOT_PDF := $(CURDIR)/the-big-ld-dict.pdf
 install_dir := $(prefix)/share/the-big-ld-dict
 install_pdf := $(install_dir)/$(notdir $(PDF))
 
-.PHONY: compilation build open install develop clean uninstall
+.PHONY: compilation build pdf open open-pdf install develop clean uninstall
 compilation:
 	@set -eu; \
 	if [ -d compilation ]; then exit 0; fi; \
@@ -40,7 +40,9 @@ build: compilation
 	$(PANDOC) --from=markdown-raw_html --to=latex --top-level-division=chapter --lua-filter=atomic.lua --output=build/entries.tex build/entries.md
 	$(LATEXMK) -lualatex -interaction=nonstopmode -halt-on-error -outdir=build dictionary.tex
 
-open: build
+pdf: build
+
+open open-pdf: pdf
 	cp -- "$(PDF)" "$(ROOT_PDF)"
 	@$(OPEN) "$(ROOT_PDF)"
 
