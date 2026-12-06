@@ -5,7 +5,7 @@ The Nameless · 0x0A P.A.
 | Target | Output |
 | --- | --- |
 | `make website` | `dist/index.html` |
-| `make serve` | Local preview at `http://127.0.0.1:8000/` |
+| `make serve` | Local preview at `http://127.0.0.1:8450/` |
 | `make book` | `build/nsh.pdf` |
 | `make ebook` | `build/nsh.epub` |
 | `make dict` | `etc/dict/` |
