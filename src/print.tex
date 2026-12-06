@@ -1,0 +1,75 @@
+\documentclass[10pt,oneside,openany]{book}
+\usepackage[paperwidth=6.25in,paperheight=9.25in,inner=.68in,outer=.68in,top=.77in,bottom=.76in,headheight=15pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+\setmonofont{DejaVu Sans Mono}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{array,booktabs,longtable,calc}
+\newcounter{none} % Uncaptioned tables in Pandoc's LaTeX output.
+\usepackage{fvextra}
+\usepackage{hyperref}
+\usepackage{embedfile}
+\definecolor{ink}{HTML}{161819}
+\definecolor{accent}{HTML}{9B2925}
+\definecolor{line}{HTML}{AEAAA3}
+\hypersetup{unicode,colorlinks=true,linkcolor=ink,urlcolor=accent,linktoc=all,
+  pdftitle={@@METATITLE@@},pdfauthor={The Nameless}}
+\color{ink}
+@@FONTS@@
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{-1}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize @@SHORT@@}
+\fancyhead[R]{\sffamily\footnotesize\nouppercase{\leftmark}}
+\fancyfoot[C]{\sffamily\footnotesize\thepage}
+\renewcommand{\headrulewidth}{.25pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\sffamily\footnotesize\thepage}\renewcommand{\headrulewidth}{0pt}}
+\titleformat{\chapter}[display]{\normalfont\Huge}{\sffamily\color{accent}\chaptername\ \thechapter}{.3em}{}
+\titlespacing*{\chapter}{0pt}{.25in}{.3in}
+\titleformat{\section}{\normalfont\Large}{}{0pt}{}
+\titlespacing*{\section}{0pt}{1.25em}{.4em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.45em}
+\setlength{\columnsep}{.23in}
+\raggedbottom
+\emergencystretch=2em
+\newcommand{\ldentry}[3]{\par\begingroup\interlinepenalty=10000\hangindent=1em\noindent
+  \hypertarget{#1}{\textbf{#2}}\enspace\textcolor{line}{/}\enspace#3\par\endgroup}
+\newcommand{\ldlink}[2]{\hyperlink{#1}{#2}}
+\newcommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\newcommand{\ldpart}[1]{\chapter*{#1}\addcontentsline{toc}{chapter}{#1}\markboth{#1}{}}
+\newcommand{\ldlogo}{%
+  \begin{tikzpicture}[x=.88mm,y=-.88mm,scale=.6]
+    \fill[ink] (3.6,4)--(16.2,4)--(16.2,82)--(62.1,82)--(62.1,96)--(3.6,96)--cycle;
+    \fill[ink] (27.9,4)--(86.4,4)--(86.4,96)--(73.8,96)--(73.8,18)--(27.9,18)--cycle;
+  \end{tikzpicture}}
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+\vspace*{.5in}
+{\sffamily\small\color{accent} @@RING@@\hfill 0x0A P.A.}\par
+\vspace{.25in}\hrule height .5pt
+\vspace{.65in}
+{\normalfont\fontsize{35}{39}\selectfont\raggedright @@TITLE@@\par}
+\vspace{.15in}
+{\large\color{accent} @@SUBTITLE@@\par}
+\vspace{.42in}
+{\fontsize{54}{58}\selectfont @@MARK@@\par}
+\vfill
+{\large The Nameless\par}
+@@DEDICATION@@
+\vspace{.45in}
+\end{titlepage}
+\frontmatter
+\tableofcontents
+\mainmatter
+@@BODY@@
+\end{document}
