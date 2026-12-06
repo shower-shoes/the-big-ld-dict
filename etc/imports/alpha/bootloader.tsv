@@ -1,0 +1,65 @@
+become	change to
+force	cause thing change move
+matter	physical stuff
+becomes	does become
+container	thing with inside place to put thing
+enter	go into
+body	whole physical thing with a boundary and parts
+nearer	more near
+nearest	most near
+touch	get signal when body and thing at same place
+own	of this self or has by rule
+sets	gives or makes a rule or many set
+setting	set state or rule
+flows	does flow
+running	in act of run
+wave	pattern move through thing or place
+hole	place in or through thing with nothing of that thing
+area	measure of space on surface or some place
+world	much place together with distinct boundary or every place at scale
+sound	wave of move through matter
+liquid	matter with same amount and shape of place it is in
+bits	very small parts
+real	is in world
+digital-place	place in digital world
+sense	body get signal of world
+loud	more sound
+environment	world around one at place and time
+fresh	new or near first time in form
+drink	take liquid into body
+quiet	little sound
+really	is real or very
+sensation	what sense
+hear	sense sound from thing
+piece	part cut or broken from whole
+wound	put round many time
+ball	round thing
+energy	measure of possible change a thing can make
+pieces	many piece
+solid	matter that keep shape
+lets	does let
+full	not open to more part
+opening	open place or hole where other thing can pass
+drop	small amount liquid or make fall
+falling	act of fall
+life	physical system that keep itself going and can make more such system
+digital-thing	thing kept as digital marks
+ring-0	processor mode with full system privilege
+drops	many drop
+living	life now
+paper	thin thing to write on
+alive	living
+programs	many program
+interrupt	signal that causes processor keep state and run other program
+live	be alive
+dead	was alive and cannot live again
+home	place one often live and can keep things
+die	become dead
+shell	program to read command and run program or act on file or setting
+unix	system that lets many kinds of thing act as file
+bootloader	program started by firmware to load next system program and give control to it
+system-management-mode	processor mode for firmware with its own memory apart from running program
+boot	start computer with firmware and bootloader
+smm	system-management-mode
+boot-system	boot
+smi	hardware interrupt that causes processor enter smm

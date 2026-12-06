@@ -1,0 +1,474 @@
+several	more than two and not many
+objects	many thing
+including	with as part
+string	sequence of marks
+mainly	for most part
+chosen	did choose
+sounds	many sound or makes sound
+silent	with no sound
+quickly	with little time
+reads	does read
+second	next after first
+mixed	with parts of distinct kinds joined
+units	things taken as one each
+narrow	less wide
+third	after first and second in order
+flat	near same height across surface
+script	set of marks for writing
+coding	rule to give number to character and get character from number
+written-character	character that can be read from a text
+scripts	many script
+sheet	thin flat part or thing
+transcription	make record of sound in chosen script
+thread	very thin long piece of cloth or thing to make it
+showing	act of show
+witness	text that can show earlier form
+glyph	seen shape of character
+abbreviated	made shorter but keep meaning or link to earlier version
+nameless	with no name or without known name
+implementation	rule and parts for making thing work
+representation	way use one sign or thing for another
+mix	put things together so both change or share place
+source-text	text used to make later text
+thinking	act of think
+symbol	sign with shared rule for use
+unicode	shared coding for characters of many scripts
+transliteration	change marks from one script to marks in another by shared rule
+atomic	one of first few marks this book takes as given or so treated in older book
+atomic-concept	concept this book or older book reads as given
+redaction	keeping joining and changing earlier text into new book
+edition	version of book
+cover-book	outside of book with its name
+page	one sheet or side in book or one place in digital text
+throat	inside front of neck through which air goes
+airflow	flow of air
+fricative	sound made as air goes through narrow place
+sound-writing	use of marks mainly to show sound parts of word
+term	word or mark with meaning inside system
+concordance	list from source-text to where word or thing goes in other text
+code-point	number in unicode used to name character
+atomics	many atomic
+pharyngeal	shape sound with back of throat
+glottal-stop	break airflow at throat then let it go
+meaning-writing	use of marks to show words or word parts by meaning and often sound
+writing-system	script and rules for write language
+languages	many language
+terms	many term
+dependency	other term or part used to build thing
+code-points	many code-point
+Ↄ	written-character code-point binary 1 0 0 0 0 1 1 0 0 0 0 0 1 1
+account	story or record of thing
+orthographic	about orthography
+definition	words or marks showing how to make or use a term from earlier terms
+dependencies	many dependency
+definitions	many definition
+dictionary	book of terms with their definitions
+credits	record of who made or helps make book
+maker	person who makes
+voice-box	part of some human or animal throat used to make voice
+glottal	of throat part where voice starts
+voiced	sound made with voice
+unvoiced	sound made without voice
+moral	term about what people should do and why
+the-nameless	name of people who make this book
+main	most important
+sound-unit	one sound part reader can follow in time
+reading	act of read or way to say character or text
+silence	not sound or when one chooses not to talk
+articulation	act of body parts that shape speech sound
+sound-sh	unvoiced fricative heard at start of shoe
+yard	open place near a house
+ethics	study of moral rule and action
+trademark	mark used to show name of goods from one maker
+logos-demos	word of people or name of book and work by the-nameless
+the-big-ld-dict	earlier dictionary of the-nameless with many atomic concepts
+spoken	did speak
+speakers	people who speak or objects that give sound
+pronunciation	way word sounds when said
+reader-page	page made for person reading
+copyright	mark or rule about who can copy work by law
+registered-mark	mark for name kept by law with authority
+™	trademark
+ld	logos-demos
+sudocode	earlier code and dictionary work from which the-big-ld-dict was made
+month	time near one cycle of moon
+mn	meaning-writing or book name for east and moon
+sound-ch	stop with fricative as in child
+oh	short voice mark for surprise or notice
+lip	edge of mouth
+digraph	two letters together for one sound
+sound-aw	vowel as in some reader saying law
+sound-ay	vowel with a move toward close front as in day
+sound-eu	two vowel marks near each other in some reading
+sound-uh	short vowel sound often used while thinking
+abjad	script whose main letter marks consonant and may leave vowel to reader or other mark
+sound-pr	two consonant marks in string
+sound-ya	vowel with consonant sound like first part of yard
+sound-yu	vowel with consonant sound like word you
+sound-yuh	short vowel with consonant sound like word you said quickly
+©	copyright
+®	registered-mark
+northwest	north and west
+sn	sound-writing or book name for west and sun
+sound-yo	vowel with consonant sound like first part of young then oh
+tongue	soft long body part in mouth to taste and shape sound
+labial	use lip to shape sound
+ipa	shared alphabet for writing speech sounds across languages
+france	country in west europe
+england	country on island northwest of much of europe
+east-west	book map of east and west by mn and sn
+dental	of teeth
+Ɔ	ipa sign code-point binary 1 1 0 0 0 0 1 1 0 vowel sign
+ɪ	ipa sign code-point binary 1 0 0 1 1 0 1 0 1 0 vowel sign
+ʃ	ipa sign code-point binary 1 0 1 0 0 0 0 0 1 1 unvoiced sound
+ʔ	ipa sign code-point binary 1 0 1 0 0 1 0 1 0 0 glottal-stop
+ʕ	ipa sign code-point binary 1 0 1 0 0 1 0 1 0 1 voiced pharyngeal fricative
+egyptian	of egypt or old language used there with several scripts
+aramaic	family of languages used by many in old asia or its scripts
+greek	language of greece or script used to write it
+ep-credit	label for evolutionary-psychology in credits
+ep	evolutionary-psychology
+θ	ipa sign code-point binary 1 1 1 0 1 1 1 0 0 0 unvoiced dental fricative
+sound-th	dental fricative heard at start of thin or this
+hieroglyph	sign in old egyptian writing that can carry sound or meaning
+japanese	language of japan or people or things of japan
+korean	language of korea or people or things of korea
+𐡀	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0
+𐡁	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 1
+𐡂	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0
+𐡃	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 1
+𐡄	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 0
+𐡅	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0 1
+𐡆	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 1 0
+𐡇	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 1 1
+𐡈	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 0
+𐡉	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 1 0 0 1
+𐡊	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 0
+𐡋	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 1 0 1 1
+𐡌	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 1 1 0 0
+𐡍	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 1 1 0 1
+𐡎	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 1 1 1 0
+𐡏	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 0 1 1 1 1
+𐡐	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 0
+𐡑	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 0 1
+𐡒	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 1 0
+𐡓	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 1 0 0 1 1
+𐡔	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 1 0 1 0 0
+𐡕	aramaic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1 0 1 0 1 0 1
+greek-letter	letter in greek script
+alpha	first letter of greek alphabet
+omega	last letter of greek alphabet
+logos	word or account in greek
+demos	people of place with public voice in greek
+alpha-omega	first to last in greek or this book
+latin	language of old rome or script used now for many languages
+etruscan	old language and writing of people in italy before rome power spread
+cats	many cat
+arabic	language family of many arab people or script for it and other language
+hieroglyphs	many hieroglyph
+𓂋	hieroglyph code-point binary 1 0 0 1 1 0 0 0 0 1 0 0 0 1 0 1 1 mouth shape
+𓂝	hieroglyph code-point binary 1 0 0 1 1 0 0 0 0 1 0 0 1 1 1 0 1 arm shape
+𓂧	hieroglyph code-point binary 1 0 0 1 1 0 0 0 0 1 0 1 0 0 1 1 1 hand shape
+𓂺	hieroglyph code-point binary 1 0 0 1 1 0 0 0 0 1 0 1 1 1 0 1 0 penis shape
+𓃀	hieroglyph code-point binary 1 0 0 1 1 0 0 0 0 1 1 0 0 0 0 0 0 leg shape
+𓄿	hieroglyph code-point binary 1 0 0 1 1 0 0 0 1 0 0 1 1 1 1 1 1 bird shape
+𓅓	hieroglyph code-point binary 1 0 0 1 1 0 0 0 1 0 1 0 1 0 0 1 1 owl shape
+𓅱	hieroglyph code-point binary 1 0 0 1 1 0 0 0 1 0 1 1 1 0 0 0 1 quail shape
+𓆓	hieroglyph code-point binary 1 0 0 1 1 0 0 0 1 1 0 0 1 0 0 1 1 snake shape
+𓇋	hieroglyph code-point binary 1 0 0 1 1 0 0 0 1 1 1 0 0 1 0 1 1
+𓈖	hieroglyph code-point binary 1 0 0 1 1 0 0 1 0 0 0 0 1 0 1 1 0
+𓉐	hieroglyph code-point binary 1 0 0 1 1 0 0 1 0 0 1 0 1 0 0 0 0 house plan
+𓉔	hieroglyph code-point binary 1 0 0 1 1 0 0 1 0 0 1 0 1 0 1 0 0
+𓊪	hieroglyph code-point binary 1 0 0 1 1 0 0 1 0 1 0 1 0 1 0 1 0
+𓋴	hieroglyph code-point binary 1 0 0 1 1 0 0 1 0 1 1 1 1 0 1 0 0
+𓎛	hieroglyph code-point binary 1 0 0 1 1 0 0 1 1 1 0 0 1 1 0 1 1
+𓎡	hieroglyph code-point binary 1 0 0 1 1 0 0 1 1 1 0 1 0 0 0 0 1
+𓏏	hieroglyph code-point binary 1 0 0 1 1 0 0 1 1 1 1 0 0 1 1 1 1
+𓏲	hieroglyph code-point binary 1 0 0 1 1 0 0 1 1 1 1 1 1 0 0 1 0
+kana	signs for units of japanese sound
+hangul	script for korean that groups letters into blocks of sound parts
+β	greek-letter code-point binary 1 1 1 0 1 1 0 0 1 0 lowercase
+γ	greek-letter code-point binary 1 1 1 0 1 1 0 0 1 1 lowercase
+δ	greek-letter code-point binary 1 1 1 0 1 1 0 1 0 0 lowercase
+ε	greek-letter code-point binary 1 1 1 0 1 1 0 1 0 1 lowercase
+ζ	greek-letter code-point binary 1 1 1 0 1 1 0 1 1 0 lowercase
+η	greek-letter code-point binary 1 1 1 0 1 1 0 1 1 1 lowercase
+ι	greek-letter code-point binary 1 1 1 0 1 1 1 0 0 1 lowercase
+κ	greek-letter code-point binary 1 1 1 0 1 1 1 0 1 0 lowercase
+λ	greek-letter code-point binary 1 1 1 0 1 1 1 0 1 1 lowercase
+μ	greek-letter code-point binary 1 1 1 0 1 1 1 1 0 0 lowercase
+ν	greek-letter code-point binary 1 1 1 0 1 1 1 1 0 1 lowercase
+ξ	greek-letter code-point binary 1 1 1 0 1 1 1 1 1 0 lowercase
+ο	greek-letter code-point binary 1 1 1 0 1 1 1 1 1 1 lowercase
+π	greek-letter code-point binary 1 1 1 1 0 0 0 0 0 0 lowercase
+ρ	greek-letter code-point binary 1 1 1 1 0 0 0 0 0 1 lowercase
+σ	greek-letter code-point binary 1 1 1 1 0 0 0 0 1 1 lowercase
+τ	greek-letter code-point binary 1 1 1 1 0 0 0 1 0 0 lowercase
+υ	greek-letter code-point binary 1 1 1 1 0 0 0 1 0 1 lowercase
+φ	greek-letter code-point binary 1 1 1 1 0 0 0 1 1 0 lowercase
+χ	greek-letter code-point binary 1 1 1 1 0 0 0 1 1 1 lowercase
+ψ	greek-letter code-point binary 1 1 1 1 0 0 1 0 0 0 lowercase
+ϙ	greek-letter code-point binary 1 1 1 1 0 1 1 0 0 1 lowercase
+ϻ	greek-letter code-point binary 1 1 1 1 1 1 1 0 1 1 lowercase
+Β	greek-letter code-point binary 1 1 1 0 0 1 0 0 1 0 uppercase
+Γ	greek-letter code-point binary 1 1 1 0 0 1 0 0 1 1 uppercase
+Δ	greek-letter code-point binary 1 1 1 0 0 1 0 1 0 0 uppercase
+Ε	greek-letter code-point binary 1 1 1 0 0 1 0 1 0 1 uppercase
+Ζ	greek-letter code-point binary 1 1 1 0 0 1 0 1 1 0 uppercase
+Η	greek-letter code-point binary 1 1 1 0 0 1 0 1 1 1 uppercase
+Θ	greek-letter code-point binary 1 1 1 0 0 1 1 0 0 0 uppercase
+Ι	greek-letter code-point binary 1 1 1 0 0 1 1 0 0 1 uppercase
+Κ	greek-letter code-point binary 1 1 1 0 0 1 1 0 1 0 uppercase
+Λ	greek-letter code-point binary 1 1 1 0 0 1 1 0 1 1 uppercase
+Μ	greek-letter code-point binary 1 1 1 0 0 1 1 1 0 0 uppercase
+Ν	greek-letter code-point binary 1 1 1 0 0 1 1 1 0 1 uppercase
+Ξ	greek-letter code-point binary 1 1 1 0 0 1 1 1 1 0 uppercase
+Ο	greek-letter code-point binary 1 1 1 0 0 1 1 1 1 1 uppercase
+Π	greek-letter code-point binary 1 1 1 0 1 0 0 0 0 0 uppercase
+Ρ	greek-letter code-point binary 1 1 1 0 1 0 0 0 0 1 uppercase
+Σ	greek-letter code-point binary 1 1 1 0 1 0 0 0 1 1 uppercase
+Τ	greek-letter code-point binary 1 1 1 0 1 0 0 1 0 0 uppercase
+Υ	greek-letter code-point binary 1 1 1 0 1 0 0 1 0 1 uppercase
+Φ	greek-letter code-point binary 1 1 1 0 1 0 0 1 1 0 uppercase
+Χ	greek-letter code-point binary 1 1 1 0 1 0 0 1 1 1 uppercase
+Ψ	greek-letter code-point binary 1 1 1 0 1 0 1 0 0 0 uppercase
+Ϙ	greek-letter code-point binary 1 1 1 1 0 1 1 0 0 0 uppercase
+Ϻ	greek-letter code-point binary 1 1 1 1 1 1 1 0 1 0 uppercase
+α	greek-letter code-point binary 1 1 1 0 1 1 0 0 0 1 lowercase alpha lowercase
+Α	greek-letter code-point binary 1 1 1 0 0 1 0 0 0 1 uppercase alpha uppercase
+ω	greek-letter code-point binary 1 1 1 1 0 0 1 0 0 1 lowercase omega lowercase
+Ω	greek-letter code-point binary 1 1 1 0 1 0 1 0 0 1 uppercase omega uppercase
+ring-0-book	alpha-omega or book of shared roots
+germanic	family of languages with german and related languages from old north europe
+latin-letter	letter in latin script
+romance	family of languages from latin speech
+old-italic	family of script in old italy including etruscan and others
+𓃭	hieroglyph code-point binary 1 0 0 1 1 0 0 0 0 1 1 1 0 1 1 0 1 lion shape
+sound-ts	stop with fricative as at end of cats
+sound-moo	voice of cow or thing like it
+chinese	languages used by people in china or people or things of china
+ا	arabic letter code-point binary 1 1 0 0 0 1 0 0 1 1 1
+ب	arabic letter code-point binary 1 1 0 0 0 1 0 1 0 0 0
+ت	arabic letter code-point binary 1 1 0 0 0 1 0 1 0 1 0
+ج	arabic letter code-point binary 1 1 0 0 0 1 0 1 1 0 0
+ح	arabic letter code-point binary 1 1 0 0 0 1 0 1 1 0 1
+د	arabic letter code-point binary 1 1 0 0 0 1 0 1 1 1 1
+ر	arabic letter code-point binary 1 1 0 0 0 1 1 0 0 0 1
+س	arabic letter code-point binary 1 1 0 0 0 1 1 0 0 1 1
+ش	arabic letter code-point binary 1 1 0 0 0 1 1 0 1 0 0
+غ	arabic letter code-point binary 1 1 0 0 0 1 1 1 0 1 0
+ك	arabic letter code-point binary 1 1 0 0 1 0 0 0 0 1 1
+ل	arabic letter code-point binary 1 1 0 0 1 0 0 0 1 0 0
+و	arabic letter code-point binary 1 1 0 0 1 0 0 1 0 0 0
+cyrillic	script used for russian ukrainian and others
+ㄱ	hangul letter code-point binary 1 1 0 0 0 1 0 0 1 1 0 0 0 1
+ㄴ	hangul letter code-point binary 1 1 0 0 0 1 0 0 1 1 0 1 0 0
+ㄷ	hangul letter code-point binary 1 1 0 0 0 1 0 0 1 1 0 1 1 1
+ㄹ	hangul letter code-point binary 1 1 0 0 0 1 0 0 1 1 1 0 0 1
+ㅁ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 0 0 0 1
+ㅂ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 0 0 1 0
+ㅅ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 0 1 0 1
+ㅈ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 1 0 0 0
+ㅊ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 1 0 1 0
+ㅋ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 1 0 1 1
+ㅌ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 1 1 0 0
+ㅍ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 1 1 0 1
+ㅎ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 1 1 1 0
+ㅏ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 0 1 1 1 1
+ㅐ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 1 0 0 0 0
+ㅑ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 1 0 0 0 1
+ㅓ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 1 0 0 1 1
+ㅕ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 1 0 1 0 1
+ㅗ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 1 0 1 1 1
+ㅛ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 1 1 0 1 1
+ㅜ	hangul letter code-point binary 1 1 0 0 0 1 0 1 0 1 1 1 0 0
+ㅠ	hangul letter code-point binary 1 1 0 0 0 1 0 1 1 0 0 0 0 0
+ㅡ	hangul letter code-point binary 1 1 0 0 0 1 0 1 1 0 0 0 0 1
+ㅣ	hangul letter code-point binary 1 1 0 0 0 1 0 1 1 0 0 0 1 1
+beta	greek-letter with forms Β and β
+gamma	greek-letter with forms Γ and γ
+delta	greek-letter with forms Δ and δ
+epsilon	greek-letter with forms Ε and ε
+zeta	greek-letter with forms Ζ and ζ
+eta	greek-letter with forms Η and η
+theta	greek-letter with forms Θ and θ
+iota	greek-letter with forms Ι and ι
+kappa	greek-letter with forms Κ and κ
+lambda	greek-letter with forms Λ and λ
+mu	greek-letter with forms Μ and μ
+nu	greek-letter with forms Ν and ν
+xi	greek-letter with forms Ξ and ξ
+omicron	greek-letter with forms Ο and ο
+pi	greek-letter with forms Π and π
+rho	greek-letter with forms Ρ and ρ
+sigma	greek-letter with forms Σ and σ
+tau	greek-letter with forms Τ and τ
+upsilon	greek-letter with forms Υ and υ
+phi	greek-letter with forms Φ and φ
+chi	greek-letter with forms Χ and χ
+psi	greek-letter with forms Ψ and ψ
+qoppa	greek-letter with forms Ϙ and ϙ
+san	greek-letter with forms Ϻ and ϻ
+ring-3-book	book built from ring-0-book with words for its own work
+rune	mark in old germanic script
+latin-upper-j	latin-letter uppercase code-point binary 1 0 0 1 0 1 0
+latin-lower-a	latin-letter code-point binary 1 1 0 0 0 0 1 lowercase
+latin-lower-b	latin-letter code-point binary 1 1 0 0 0 1 0 lowercase
+latin-lower-c	latin-letter code-point binary 1 1 0 0 0 1 1 lowercase
+latin-lower-d	latin-letter code-point binary 1 1 0 0 1 0 0 lowercase
+latin-lower-e	latin-letter code-point binary 1 1 0 0 1 0 1 lowercase
+latin-lower-f	latin-letter code-point binary 1 1 0 0 1 1 0 lowercase
+latin-lower-g	latin-letter code-point binary 1 1 0 0 1 1 1 lowercase
+latin-lower-h	latin-letter code-point binary 1 1 0 1 0 0 0 lowercase
+latin-lower-i	latin-letter code-point binary 1 1 0 1 0 0 1 lowercase
+latin-lower-j	latin-letter code-point binary 1 1 0 1 0 1 0 lowercase
+latin-lower-k	latin-letter code-point binary 1 1 0 1 0 1 1 lowercase
+latin-lower-l	latin-letter code-point binary 1 1 0 1 1 0 0 lowercase
+latin-lower-m	latin-letter code-point binary 1 1 0 1 1 0 1 lowercase
+latin-lower-n	latin-letter code-point binary 1 1 0 1 1 1 0 lowercase
+latin-lower-o	latin-letter code-point binary 1 1 0 1 1 1 1 lowercase
+latin-lower-p	latin-letter code-point binary 1 1 1 0 0 0 0 lowercase
+latin-lower-q	latin-letter code-point binary 1 1 1 0 0 0 1 lowercase
+latin-lower-r	latin-letter code-point binary 1 1 1 0 0 1 0 lowercase
+latin-lower-s	latin-letter code-point binary 1 1 1 0 0 1 1 lowercase
+latin-lower-t	latin-letter code-point binary 1 1 1 0 1 0 0 lowercase
+latin-lower-u	latin-letter code-point binary 1 1 1 0 1 0 1 lowercase
+latin-lower-v	latin-letter code-point binary 1 1 1 0 1 1 0 lowercase
+latin-lower-w	latin-letter code-point binary 1 1 1 0 1 1 1 lowercase
+latin-lower-x	latin-letter code-point binary 1 1 1 1 0 0 0 lowercase
+latin-lower-y	latin-letter code-point binary 1 1 1 1 0 0 1 lowercase
+latin-lower-z	latin-letter code-point binary 1 1 1 1 0 1 0 lowercase
+latin-upper-a	latin-letter code-point binary 1 0 0 0 0 0 1 uppercase
+latin-upper-b	latin-letter code-point binary 1 0 0 0 0 1 0 uppercase
+latin-upper-c	latin-letter code-point binary 1 0 0 0 0 1 1 uppercase
+latin-upper-d	latin-letter code-point binary 1 0 0 0 1 0 0 uppercase
+latin-upper-e	latin-letter code-point binary 1 0 0 0 1 0 1 uppercase
+latin-upper-f	latin-letter code-point binary 1 0 0 0 1 1 0 uppercase
+latin-upper-g	latin-letter code-point binary 1 0 0 0 1 1 1 uppercase
+latin-upper-h	latin-letter code-point binary 1 0 0 1 0 0 0 uppercase
+latin-upper-i	latin-letter code-point binary 1 0 0 1 0 0 1 uppercase
+latin-upper-k	latin-letter code-point binary 1 0 0 1 0 1 1 uppercase
+latin-upper-l	latin-letter code-point binary 1 0 0 1 1 0 0 uppercase
+latin-upper-m	latin-letter code-point binary 1 0 0 1 1 0 1 uppercase
+latin-upper-n	latin-letter code-point binary 1 0 0 1 1 1 0 uppercase
+latin-upper-o	latin-letter code-point binary 1 0 0 1 1 1 1 uppercase
+latin-upper-p	latin-letter code-point binary 1 0 1 0 0 0 0 uppercase
+latin-upper-q	latin-letter code-point binary 1 0 1 0 0 0 1 uppercase
+latin-upper-r	latin-letter code-point binary 1 0 1 0 0 1 0 uppercase
+latin-upper-s	latin-letter code-point binary 1 0 1 0 0 1 1 uppercase
+latin-upper-t	latin-letter code-point binary 1 0 1 0 1 0 0 uppercase
+latin-upper-u	latin-letter code-point binary 1 0 1 0 1 0 1 uppercase
+latin-upper-v	latin-letter code-point binary 1 0 1 0 1 1 0 uppercase
+latin-upper-w	latin-letter code-point binary 1 0 1 0 1 1 1 uppercase
+latin-upper-x	latin-letter code-point binary 1 0 1 1 0 0 0 uppercase
+latin-upper-y	latin-letter code-point binary 1 0 1 1 0 0 1 uppercase
+latin-upper-z	latin-letter code-point binary 1 0 1 1 0 1 0 uppercase
+french	romance language spoken in france and many other places
+𐌀	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 0
+𐌁	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 0 1
+𐌂	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 0 0 1 0
+𐌄	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 0
+𐌅	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 0 1 0 1
+𐌇	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 0 1 1 1
+𐌊	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 1 0 1 0
+𐌋	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 1 0 1 1
+𐌌	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 1 1 0 0
+𐌍	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 1 1 0 1
+𐌎	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 0 1 1 1 0
+𐌐	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 0
+𐌑	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 1 0 0 0 1
+𐌒	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 1 0 0 1 0
+𐌙	old-italic letter code-point binary 1 0 0 0 0 0 0 1 1 0 0 0 1 1 0 0 1
+mandarin	chinese language group with many speakers and shared state form
+han	script used for chinese and partly for japanese and in other culture
+xiaoerjing	arabic script used to write some chinese languages
+И	cyrillic letter code-point binary 1 0 0 0 0 0 1 1 0 0 0
+Н	cyrillic letter code-point binary 1 0 0 0 0 0 1 1 1 0 1
+П	cyrillic letter code-point binary 1 0 0 0 0 0 1 1 1 1 1
+Р	cyrillic letter code-point binary 1 0 0 0 0 1 0 0 0 0 0
+С	cyrillic letter code-point binary 1 0 0 0 0 1 0 0 0 0 1
+Ш	cyrillic letter code-point binary 1 0 0 0 0 1 0 1 0 0 0
+Я	cyrillic letter code-point binary 1 0 0 0 0 1 0 1 1 1 1
+sound-eta	sound of letter eta in some reading
+sound-ps	two consonant marks for sound of psi
+sound-san	source label for sound linked to san
+futhark	old germanic rune writing
+j	the letter latin-upper-j
+english	germanic language first spoken in what now called england with many words from french latin and other
+han-character	character in han script
+hebrew	language of old israel and judah used in holy books and used now in israel or its script
+phoenician	old language and consonant writing used near shore north of israel
+ᚠ	futhark rune code-point binary 1 0 1 1 0 1 0 1 0 0 0 0 0
+ᚢ	futhark rune code-point binary 1 0 1 1 0 1 0 1 0 0 0 1 0
+ᛚ	futhark rune code-point binary 1 0 1 1 0 1 1 0 1 1 0 1 0
+ᛟ	futhark rune code-point binary 1 0 1 1 0 1 1 0 1 1 1 1 1
+j-credit	label used for j in credits
+三	han-character code-point binary 1 0 0 1 1 1 0 0 0 0 0 1 0 0 1 meaning three
+兒	han-character code-point binary 1 0 1 0 0 0 1 0 1 0 1 0 0 1 0 meaning child
+小	han-character code-point binary 1 0 1 1 1 0 0 0 0 0 0 1 1 1 1 meaning little
+山	han-character code-point binary 1 0 1 1 1 0 0 0 1 1 1 0 0 0 1 meaning mountain
+木	han-character code-point binary 1 1 0 0 1 1 1 0 0 1 0 1 0 0 0 meaning tree
+祂	han-character code-point binary 1 1 1 1 0 0 1 0 1 0 0 0 0 1 0 written pronoun for god
+經	han-character code-point binary 1 1 1 1 1 0 1 1 0 0 1 0 0 1 1 meaning thread through cloth or main text of teaching
+艮	han-character code-point binary 1 0 0 0 0 0 1 0 0 1 1 0 1 1 1 0 sound hint in some han-character
+日	han-character code-point binary 1 1 0 0 1 0 1 1 1 1 0 0 1 0 1 meaning sun or day
+月	han-character code-point binary 1 1 0 0 1 1 1 0 0 0 0 1 0 0 0 meaning moon or month
+曰	han-character code-point binary 1 1 0 0 1 1 0 1 1 1 1 0 0 0 0 meaning say
+hebrew-letter	letter in hebrew script
+𐤀	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 0 0
+𐤂	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 0
+𐤃	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 0 0 1 1
+𐤆	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1 1 0
+𐤇	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 0 1 1 1
+𐤈	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 1 0 0 0
+𐤌	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 1 1 0 0
+𐤍	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 1 1 0 1
+𐤎	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 1 1 1 0
+𐤏	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 0 1 1 1 1
+𐤐	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 1 0 0 0 0
+𐤒	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 1 0 0 1 0
+𐤓	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 1 0 0 1 1
+𐤔	phoenician letter code-point binary 1 0 0 0 0 1 0 0 1 0 0 0 1 0 1 0 0
+儿	han-character code-point binary 1 0 1 0 0 0 1 0 0 1 1 1 1 1 1 abbreviated form of 兒
+山三	sequence of 山 and 三 name for the third mountain
+经	han-character code-point binary 1 1 1 1 1 1 0 1 1 0 0 1 1 1 1 abbreviated form of 經
+根	han-character code-point binary 1 1 0 1 0 0 0 0 0 1 1 1 0 0 1 meaning root with 木 as meaning hint and 艮 as sound hint
+sound-gen	source label for a reading of 艮
+א	hebrew-letter code-point binary 1 0 1 1 1 0 1 0 0 0 0
+ב	hebrew-letter code-point binary 1 0 1 1 1 0 1 0 0 0 1
+ג	hebrew-letter code-point binary 1 0 1 1 1 0 1 0 0 1 0
+ד	hebrew-letter code-point binary 1 0 1 1 1 0 1 0 0 1 1
+ה	hebrew-letter code-point binary 1 0 1 1 1 0 1 0 1 0 0
+ו	hebrew-letter code-point binary 1 0 1 1 1 0 1 0 1 0 1
+ז	hebrew-letter code-point binary 1 0 1 1 1 0 1 0 1 1 0
+ח	hebrew-letter code-point binary 1 0 1 1 1 0 1 0 1 1 1
+ט	hebrew-letter code-point binary 1 0 1 1 1 0 1 1 0 0 0
+י	hebrew-letter code-point binary 1 0 1 1 1 0 1 1 0 0 1
+ך	hebrew-letter code-point binary 1 0 1 1 1 0 1 1 0 1 0
+כ	hebrew-letter code-point binary 1 0 1 1 1 0 1 1 0 1 1
+ל	hebrew-letter code-point binary 1 0 1 1 1 0 1 1 1 0 0
+ם	hebrew-letter code-point binary 1 0 1 1 1 0 1 1 1 0 1
+מ	hebrew-letter code-point binary 1 0 1 1 1 0 1 1 1 1 0
+ן	hebrew-letter code-point binary 1 0 1 1 1 0 1 1 1 1 1
+נ	hebrew-letter code-point binary 1 0 1 1 1 1 0 0 0 0 0
+ס	hebrew-letter code-point binary 1 0 1 1 1 1 0 0 0 0 1
+ע	hebrew-letter code-point binary 1 0 1 1 1 1 0 0 0 1 0
+ף	hebrew-letter code-point binary 1 0 1 1 1 1 0 0 0 1 1
+פ	hebrew-letter code-point binary 1 0 1 1 1 1 0 0 1 0 0
+ץ	hebrew-letter code-point binary 1 0 1 1 1 1 0 0 1 0 1
+צ	hebrew-letter code-point binary 1 0 1 1 1 1 0 0 1 1 0
+ק	hebrew-letter code-point binary 1 0 1 1 1 1 0 0 1 1 1
+ר	hebrew-letter code-point binary 1 0 1 1 1 1 0 1 0 0 0
+ש	hebrew-letter code-point binary 1 0 1 1 1 1 0 1 0 0 1
+ת	hebrew-letter code-point binary 1 0 1 1 1 1 0 1 0 1 0
+redactor	person who does redaction as in study of bible and other source-text
+yhwh-name	four letters of hebrew name of god often rendered as yahweh
+r-credit	label for redactor in credits
+r	redactor
+tetragrammaton	greek name for four letters of yhwh-name
+χριστος	christ
+coptic	late form of egyptian used in church or its script with greek and other letters
+Ⲁ	coptic letter code-point binary 1 0 1 1 0 0 1 0 0 0 0 0 0 0
+Ⲃ	coptic letter code-point binary 1 0 1 1 0 0 1 0 0 0 0 0 1 0
+Ⲅ	coptic letter code-point binary 1 0 1 1 0 0 1 0 0 0 0 1 0 0
+ⲇ	coptic letter code-point binary 1 0 1 1 0 0 1 0 0 0 0 1 1 1
