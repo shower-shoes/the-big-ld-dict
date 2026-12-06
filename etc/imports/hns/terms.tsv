@@ -1,0 +1,143 @@
+hns	human language for people who make and use digital things
+hns-tool	thing person can use to do work
+hns-user	person who use hns-tool
+hns-owner	person who can choose what others can do with thing
+hns-control	choose what can happen with thing
+hns-code	words and signs in rules a computer can read and do
+hns-script	file with hns-code to run in order
+hns-process	program while computer run it
+hns-input	thing given to hns-process to use
+hns-output	thing given by hns-process after work
+hns-error	hns-output that says work did not go as wanted
+hns-status	number a hns-process gives at end to say if work went as wanted
+hns-value	thing a name can stand for
+hns-env	names with hns-value a hns-process can read and give to a new hns-process
+hns-permission	rule for who can read or change or run thing
+hns-host	computer and rules under which program run
+hns-unix	way for many small hns-tool to work with the same directory file and text
+hns-bash	unix shell that read and run hns-code
+hns-terminal	place to send words and key to a hns-process and see its hns-output
+hns-tty	hns-terminal that send and get text
+hns-app	program a person can open to do kinds of work
+hns-pty	two ends of a digital hns-tty one for hns-app and one for program
+hns-pipe	pass hns-output of one process as input to another process
+hns-stdin	input a process can read with no file name given
+hns-stdout	usual hns-output of a process
+hns-message	signs sent for someone to read or hear
+hns-stderr	hns-output of a process for error and other hns-message about the work
+hns-quote	hns-code signs that tell shell to take words together or keep signs as text
+hns-path-list	ordered list of directory to look for a named thing
+hns-bin-executable	host can run this program
+hns-path-env	hns-env name whose value list directory to find hns-bin-executable command
+hns-bin	directory for names of things to run
+hns-lib	directory for named things that another program can use while it run
+hns-etc	directory for named text a person or program can read to know how to work
+hns-prefix	directory that holds hns-bin hns-lib hns-etc or some of them as parts of one place
+hns-module	named code a program can put to use while it run
+hns-import	find a named hns-module and bring it into the run program
+hns-source	read and do code in the shell already run
+hns-function	name for work the same program can call with different input
+hns-expanded	made more or show more
+hns-alias	short name hns-expanded to other words by the shell before it run the command
+hns-link	thing at one place that points to another thing
+hns-symlink	file that points to a path for another file or directory
+hns-config	text kept so a program can know how to work
+hns-rc	hns-config a shell can read and do when it start
+hns-profile	choice kept for how a place or program should start
+hns-editor	program to read and change text
+hns-buffer	text held in the hns-editor while a person changes it
+hns-headings	names at start of part of text
+hns-markdown	way to mark hns-headings links and other parts of text with small signs
+hns-arguments	words give more about the command to run
+hns-cli	way to give command as words and hns-arguments
+hns-gui	way to give command with visible things a person can pick
+hns-tui	way to show things a person can pick in a hns-terminal
+hns-relative	path from a place already known
+hns-cwd	directory a hns-process uses as the start of a hns-relative
+hns-view	what a person can see from one place
+hns-root	first place of a path used to reach all places the hns-view can see
+hns-key	name for thing a person can press to send a sign or do work
+hns-tab	separate place of work that person can open next to other places of work
+hns-patch	text that shows how to change file from before to after
+hns-version	name for a state of a thing that changes
+hns-git	program that can keep named hns-version of work and show what changed
+hns-format	rules for how signs in a file stand for things
+hns-computers	many thing that follow rules to run a program
+hns-network	many hns-computers with ways to send and get things from each other
+hns-receive	get what was sent
+hns-request	ask to do work
+hns-server	program that can hns-receive hns-request and send answer to another program
+hns-doable	can do
+hns-offline	hns-doable to work without use of the hns-network
+hns-shape	way parts of thing go together
+hns-test	do work with known input and see if result hns-shape a rule
+hns-bug	way program works that goes against what a person need
+hns-repro	small set of steps another person can run to see the same hns-bug
+hns-footgun	hns-tool that does what you tell it and you learn what you tell it
+hns-ship	give other people a version they can use
+hns-archaic	old thing a person can still use while the new thing keeps learning to open its own file
+hns-deprecated	mark to say use this while you have to and choose next thing for new work
+hns-named	can call by some name
+hns-two	one and one
+hns-three	one and hns-two
+hns-twelve	four and four and four
+hns-grug	person who makes one part work before named hns-twelve more parts
+hns-dogfood	use your own tool for your own work before you ask other people
+hns-hack	small change to make thing do new work with what is here
+hns-example	part of work a person can see and try to learn the way
+hns-data	things kept as signs for a program to read
+hns-ai	program made to do work people know through see hear think or learning
+hns-model	set of rules and hns-value a program uses to make hns-output from hns-input
+hns-weights	number kept by the hns-model that shape what it does with hns-input
+hns-training	change hns-weights from many example to make hns-model hns-output fit a rule
+hns-part-of	be a sign for a thing
+hns-token	part of an input or hns-output the hns-model hns-part-of with a number
+hns-tokenizer	program that turn given data into a list of hns-token and can turn that list back into signs
+hns-vector	list of number that together stand for a thing
+hns-choose	make a choice
+hns-embedding	hns-vector learned or hns-choose to stand for a hns-token or other thing
+hns-use-weight	number that makes part count more or less
+hns-attention	make a new hns-vector by using more or less of each hns-vector it can see
+hns-transformer	hns-model built from hns-attention over a sequence and other changes to each place in that sequence
+hns-context	given signs the hns-model can use for this answer
+hns-context-window	limit on the list of hns-token the hns-model can use for an answer
+hns-prompt	words or other signs given to lead an hns-ai answer or action
+hns-likelihood	number for how possible a result is
+hns-language-model	hns-model that gives hns-likelihood for signs that can come next in language
+hns-allowed	rule says you can do
+hns-sampling	choose one possible next hns-token using hns-likelihood from the hns-model
+hns-from-each-other	in a group with
+hns-chance	way a thing can happen hns-from-each-other different things that can happen
+hns-lead	go before and help what follows
+hns-temperature	number for making high hns-likelihood count more or less in hns-sampling
+hns-inference	use already learned hns-weights to make hns-output for given input
+hns-completion	word or text made as a next part from given input
+hns-sounds	is hear as
+hns-hallucination	hns-model hns-output that hns-sounds like known thing and is made without fit to world
+hns-agent	program that uses a hns-model to choose work can call hns-tool and can read their hns-output
+hns-grounding	tie hns-model hns-output to things a person or hns-agent can find and check
+hns-tool-call	hns-request in hns-model hns-output for another program to do a named job
+hns-approval	person says if the hns-agent can take a given action
+hns-handoff	send goal state and open work from one person or hns-agent to another
+hns-codex	name of a command that open an hns-ai hns-code hns-agent
+hns-lord	name of a command that gives a text hns-request to an hns-ai program
+hns-claude	name used here for a command that open another hns-ai hns-code hns-agent
+hns-limit	point where thing can go no more
+hns-act	do something
+hns-sandbox	hns-limit on what places and hns-act a process can use
+hns-pair-programming	two people work on one change and each can look at the work
+hns-rollback	return to a known earlier version
+hns-autocomplete	making a guess about the next name so a person can pick it
+hns-smaller	little with other thing more
+hns-finish	end work when goal is fit
+hns-first-run	try a small example a person can do and check
+hns-coming	first time in sight or at a place
+hns-year	time it takes earth to go round sun once
+hns-first-transformer-paper	text from the group who first give the hns-transformer a name and show how it works
+hns-p-a	new way to count time with the first hns-year when people can read hns-first-transformer-paper
+hns-0x00	first hns-year of hns-p-a
+hns-emacs	hns-editor and place to run many things and old joke about where that ends
+hns-vim	hns-editor whose key can mean move or change text
+hns-repl	program that read command do it show answer and do that again
+hns-old-calendar	a way of count of hns-year used before now
+hns-2017	hns-year in hns-old-calendar when people can first read hns-first-transformer-paper

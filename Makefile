@@ -1,9 +1,11 @@
 PYTHON ?= python3
-BOOK := ../../logos-demos/alpha-omega/book.py
+READER = PYTHON="$(PYTHON)" ./bin/book
 
-.PHONY: build check
-build:
-	$(PYTHON) $(BOOK) build --output dist
+.PHONY: all website book ebook dict check
+all: website
 
-check:
-	$(PYTHON) $(BOOK) check
+website book ebook dict check:
+	$(READER) $@
+
+.PHONY: build
+build: website

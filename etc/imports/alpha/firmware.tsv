@@ -1,0 +1,515 @@
+at	@
+mark	.
+distinct	-
+or	|
+not	!
+is	:
+less	<
+of	at
+by	at
+this	at mark
+than	distinct
+different	distinct
+either	or
+thing	mark or distinct
+same	not distinct
+and	not or not not
+no	not
+if	or not
+yes	is
+be	is
+am	is
+are	is
+less-than	less
+other	not this
+one	this
+the	this
+from	distinct this
+about	at thing
+it	this thing
+equal	same
+together	at same
+as	same
+also	and
+but	and distinct
+true	is and not not
+rather-than	and not
+nothing	no thing
+unless	if not
+that	other
+to	at other
+more	other less this
+none	not one
+two	one and other
+1	one
+a	one
+only	one and not other
+self	this one
+whether	if one or other
+single	one
+its	of it
+it's	it is
+with	together
+itself	same thing as it
+even	and also
+though	but
+false	not true
+place	mark at this or that
+order	this less that
+for	to
+between	at from this to that
+change	from this to other
+many	more than one
+greater-than	more
+multiple	more than one
+>	more
+bit	either one or none
+zero	none
+three	two and one
+four	two and two
+pair	two thing
+an	a
+just	only
+me	self
+you	other self
+without	not with
+have	with self
+without-not	with not
+here	this place
+there	that place
+toward	to place
+point	one place or mark
+list	order of thing
+time	order of change
+move	change place
+process	order of change
+result	thing from change
+cause	this change and from this that change
+part	one of many
+some	one or many
+things	many thing
+stuff	many thing
+type	many thing same mark
+set	many distinct thing
+these	this many
+those	that many
+places	many place
+lots	many
+marks	many mark
+zero-or-one	bit
+digital	mark as bit
+0	zero
+five	four and one
+my	of me
+i	me
+your	of you
+has	have
+direction	from here to there
+elsewhere	there
+points	many point
+then	that time
+physical	thing at place and time
+now	this time
+during	at same time
+event	change at time
+state	thing at time
+situation	thing and place and time together
+often	at many time
+normal	same at many time
+once	one time
+times	many time
+go	move to
+come	move here
+leave	move from
+bring	move with to
+attraction	move toward other
+because	from cause
+effect	result of cause
+give	cause other have
+do	cause change
+make	cause thing to be
+in	at part of
+step	one part of order
+half	one of two same part
+parts	many part
+any	some
+every	not some not
+something	some thing
+which	one of some
+possible	if some and not none
+sometimes	at some time
+group	some thing together
+collection	things together
+general	of many type
+specific	of this one type
+instance	one of type
+kind	type
+such	of same type
+they	those
+six	five and one
+we	you and i
+turn	change direction
+directions	many direction
+along	with points same and direction
+so	if then
+being	be now
+present	now
+moving	change place now
+while	during
+happen	be event
+mode	type of state
+states	many state
+usual	normal
+source	thing other thing come from
+arrive	come to a place
+collect	bring together
+signal	mark bring change elsewhere
+action	thing one do
+act	do thing
+does	do
+put	make at place
+pull	make move toward
+cut	make one thing many part
+separate	make distinct
+send	make go to other place
+take	make thing go from there to here
+add	make more by one or more part
+inside	in
+out	not in
+join	go in with
+fast	more move in less time
+slow	less move in more time
+similar	same in many part
+pattern	same order in many thing
+sequence	marks in order
+ordered	in order
+almost	less than one step from
+complicated	many distinct part and step
+steps	many step
+build	make from parts
+anything	any thing
+ever	at any time
+all	every
+everything	every thing
+both	every of two
+universe	every physical thing and place
+each	every one
+least	less than every other
+most	more than every other
+what	which thing
+maybe	possible
+probably	more possible
+space	possible place and direction
+member	one in group or set
+groups	many group
+kinds	many kind
+them	they
+seven	six and one
+us	we
+happen-to	happen to
+very	more than usual
+strange	not usual
+common	usual for many
+again	same act other time
+instruction	mark for act to do
+doing	act of do
+making	act of make
+acts	many act
+goes	does go
+happens	does happen
+moves	does move
+turns	does turn
+gives	does give
+changes	does change
+makes	does make
+brings	does bring
+causes	does cause
+sort	type or put in type
+puts	does put
+choose	take one from some
+get	take or come to have
+takes	does take
+plus	add
+into	to inside
+empty	with none inside
+contain	have inside
+outside	out
+boundary	between in and out
+remove	make move out
+joining	act of join
+patterns	many pattern
+line	sequence of point
+path	sequence of places from this to that
+whole	all parts together
+always	at all time
+count	mark one for each
+per	for each
+mostly	for most part
+usually	at most time or for most kind
+why	what cause
+where	what place
+when	what time
+may	maybe
+near	less space between
+far	more space between
+their	of them
+eight	seven and one
+our	of us
+weird	strange
+repeat	do same again
+recurring	happen again
+instructions	many instruction
+execute	do instruction
+command	instruction to do act
+choice	take one from some possible acts or things
+pick	choose
+gets	does get
+split	cut into part
+enters	goes into
+outer	more outside
+axis	line from one point toward other
+route	path
+link	mark that points to other thing or path
+break	make not whole
+connect	make two thing part of whole
+number	count of set
+measure	count of same part
+size-count	count more or less marks
+rule	when this then do that
+side	part near outside
+flow	change by near points in time or place
+new	come to be near now
+away	to far
+farther	more far
+byte	eight bit
+run	execute many instruction
+direct	point toward or give command
+linked	with link between
+connected	have link
+breaks	does break
+merge	connect and make one
+connection	when things connect
+binary	number as list of bit
+zero-place	place with number zero in one order
+test	do act and measure result
+amount	number or size-count
+system	parts together with rule for change
+principle	rule about many act
+encode	make mark for thing by rule
+decode	get thing from mark by rule
+operation	act make change by rule
+apart	distinct place or rule
+map	rule from one thing to other or mark of where things are
+sign	mark or act that point to other thing by rule
+against	toward with other direction or rule
+rules	many rule
+unit	one thing by rule
+on	at side
+across	from one side to other
+through	in and out other side
+front	side to direction
+middle	place between side and other side
+surface	side at outside
+forth	away from here
+push	make move away
+repulsion	move away from other
+size	amount of space
+scale	marks of amount with same order
+much	more amount
+minus	remove amount
+total	all amount together
+signs	many sign
+off	not on
+before	less on time
+opposite	most other on same order
+limit	boundary on amount or action
+height-order	order by less on a line
+row	line across
+changing	many change through time
+pass	go from one place to other through path
+left	this side if front
+right	other side if front
+back	other of front
+forward	move toward front
+shape	order of surface of thing
+big	more size
+small	less size
+long	more size in line or time
+short	less size in line or time
+lot	much
+text	sequence of signs put in order
+was	is before now
+had	have before now
+after	other before this
+past	before now
+first	before all other
+did	do before now
+earlier	more before
+ground	point or surface set at zero for height-order
+high	more along height-order
+low	less along height-order
+height-mark	point in height-order
+above-ground	point more than zero in height-order
+below-ground	point less than zero in height-order
+trace	mark left by act
+width	size left to right
+around	through near place and back
+form	shape
+bigger	more big
+large	big
+few	small number
+little	small amount
+smaller	more small
+tiny	very small
+dense	many thing in small place
+old	is from time long before now
+read	get thing or act that signs point to in text
+write	put signs in sequence as text
+texts	many text
+been	was
+later	time after now
+future	after now
+last	after all other
+version	same kind thing after change
+follow	move after or move in same path or act by a rule
+old-time	past time
+start	first change
+next	first after this
+got	did get
+given	did give
+made	did make
+broke	did break
+broken	did break or not whole
+changed	did change
+encoded	did encode
+repeated	did repeat
+sent	did send
+moved	did move
+added	did add
+prior	earlier
+vertical-axis	axis in order from one side of ground to other across ground
+above	at a more high point in height-order
+higher	more high
+below	at a more low point in height-order
+lower	make more low
+traces	many trace
+wide	more width
+rotate	turn around point
+round	shape same far from middle all around
+copy	make other with same form
+simple	few part and step
+soon	after now by little time
+older	more old
+will	later may
+stay	same at later time
+stop	last act
+end	last part
+original	first version
+follows	does follow
+early	near start
+started	did start
+can	some act possible by given rule
+vertical-axis-order	order with ground as a first given point and other points in each direction
+machine	made thing do operation
+digital-world	every place made of digital mark and rule
+creation	thing made or act of make
+marked	made mark on
+additional	added to prior amount
+height	measure of points on vertical-axis from zero
+up	toward above in height-order
+upper	more above
+down	toward below in height-order
+root	first source or part most below
+wider	more wide
+rotated	did rotate
+copied	did copy
+would	will if
+still	stay at now
+twist	turn part and other part stay
+keep	make stay
+substrate	thing where mark stay
+stable	stay in state
+stays	does stay
+let	not stop
+stops	does stop
+edge	end of surface
+until	before end
+way	order of step to end
+done	did and end
+late	near end or after usual time
+reach	go to a place or arrive at one end
+can't	not can
+cannot	not can
+need	not can without
+open	can pass through
+sophisticated	complicated and can do much
+possible-state	state that can be
+power	can make change
+privilege	can do act by rule
+even-number	number can split into two same amount
+ready	at state that can act
+object	thing one can point to
+hardware	physical part of machine
+tall	more height
+level	same height at different places or part of order
+top	most up side
+rise	go up
+bottom	most down side
+fall	go down
+column	line up and down
+character	one mark in text that can be copied by rule
+going	move at now or still doing
+hold	keep at same place
+store	put in place and keep
+kept	did keep
+remains	stays at place after other move
+steady	stays near same through many times
+permission	rule that let act
+yet	until now
+how	what way
+inverse	other way that make first change go back
+doable	can do by some way
+relation	way things connect
+ways	many way
+access	can reach read or change
+enough	as much as need
+close	make not open
+closed	not open
+under	below or in power of
+control	power to cause action or stop change
+even-as-number	even-number
+odd	number not even-number
+processor	hardware do instruction
+depth	size front to back or top to bottom
+sit	stay on bottom
+table	list of row and column
+characters	many character
+let-go	stop hold
+held	did hold
+holds	does hold
+storage	place to store thing
+stored	did store
+data	marks kept or moved to other place
+memory	marks from before kept at now
+note	short text kept to read later
+thin	less width or depth
+thick	have much depth
+bound	held to one thing
+program	sequence of instruction and data a machine can run
+record	data about act or thing
+sharp	thin point at edge
+name	mark bound by rule so it can point at one thing
+computer	machine run program by digital rule
+code	program as marks or rule for encode
+input	thing put into process or program
+load	put program or data in memory
+named	with name
+call	send a name as signal or give name to thing
+label	name put on thing
+names	many name or gives name
+software	program for computer
+file	named digital thing computer can open read or write
+called	has name or did call
+firmware	software stored with hardware to start machine and make hardware ready
+directory	digital place with names for file or other digital place
+file-system	computer rule to keep file and directory

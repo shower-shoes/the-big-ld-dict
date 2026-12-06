@@ -1,0 +1,175 @@
+# NSHhнη · YHWH
+
+yhwh is an nsh-app for your file your words and your work
+nsh-owner-goal
+nsh-ai-goal
+nsh-story-goal
+choose a word to see what it uses
+follow the next word to learn its part
+nsh-cli-help in the nsh-terminal-pane
+nsh-tty-help in nsh-shaddai
+
+# Find a place, make a thing
+
+open nsh-files
+write a path in nsh-directory-field or choose a place
+nsh-dot nsh-working-directory
+nsh-tilde home
+nsh-at nsh-working-bookmark
+nsh-slash root of this hns-view
+choose a directory to nsh-expand or choose again to nsh-enter-place
+nsh-open-folder-as-root gives the hns-tab a new nsh-slash
+nsh-back-to-workspace to go back
+nsh-navigation-boundary is a rule for the hns-view
+
+nsh-add-name to make a place or a thing
+nsh-civilized makes hns-bin hns-lib and hns-etc
+nsh-anarchic can start with none
+nsh-custom-place keep nsh-architecture
+nsh-plain keep here
+nsh-named-thing find by name
+hns-bin run hns-lib hns-import hns-etc read
+nsh-all one hns-function three ways to call it
+open nsh-places then nsh-enable-prefix to find words there
+nsh-disable-prefix to take a place out
+nsh-find-names look in hns-enabled places
+nsh-name-command do the same work from the nsh-terminal-pane
+nsh-root-bashrc read nsh-prefix-profile
+nsh-load-prefixes read it again
+nsh-add-prefix and nsh-del-prefix change places for this shell
+nsh-prefixes-var shows hns-enabled places
+nsh-import-name find a hns-module in order
+nsh-unix-prefix-file keeps places on a unix host
+nsh-root-bashrc-override tells hns-bash where to find nsh-root-bashrc
+nsh-mobile-prefix-file keeps places on nsh-mobile
+
+# Try a place and a name
+
+nsh-open-desktop-example or nsh-open-tty-example
+nsh-work-example
+nsh-create-place-example
+nsh-create-all-example
+nsh-enable-example
+nsh-load-prefixes
+open the new hns-function in hns-editor and write nsh-hello-function
+save
+nsh-hello-example
+
+# Work on a file
+
+open a file in hns-editor to read and change
+hns-tab keep work in many places
+nsh-live-preview see the text and its marks as you work
+nsh-source-view read all marks
+nsh-reading-view read the made text
+save keep your change in the file
+nsh-autosave can save after a change
+if nsh-conflict look at both before you save
+nsh-original-file can still change outside the hns-app
+nsh-file-reload read what is in the file now
+nsh-recovery-text can give back work after the hns-app stops
+nsh-move-change and nsh-copy change where things are found
+nsh-move-multiselect if many file belong together
+nsh-trash keep a way to get a hns-removed file back
+nsh-search or nsh-filter find a word or thing
+nsh-image nsh-video nsh-pdf open in nsh-viewer
+nsh-preview-option can choose nsh-system-opener for nsh-pdf
+nsh-share-file give a save file to another hns-app
+
+# Two ways to run a command
+
+nsh-terminal-pane run program on the host
+nsh-initial run what the hns-app hns-understand with words or nsh-tile
+open nsh-logos to see what this place can run
+nsh-atomics work with words and file
+nsh-builtins give work to the hns-app
+nsh-letters give a short name to a command
+nsh-logo give a name to a hns-script you want to run again
+nsh-script-grid order nsh-tile and choose run
+hns-pipe send hns-output to the next command
+nsh-run-in-shell send the command to your host shell
+nsh-command-palette find hns-app hns-act
+nsh-keys-help see the key
+nsh-hotkeys change a key
+nsh-key-path can give a key to another nsh-pane
+nsh-settings choose how the hns-app works
+nsh-shell-install and nsh-manage-bshrc for a unix host
+
+# Where am I running?
+
+nsh-desktop gives file hns-editor nsh-terminal-pane and nsh-initial
+nsh-three can show places in three directions
+nsh-sinammon uses the same shell work on hns-linux
+nsh-shaddai gives file hns-editor nsh-terminal-pane and help in a hns-tty
+nsh-obsidian uses file in a nsh-vault
+nsh-mobile run nsh-initial and open file the system let it use
+nsh-android can use nsh-android-shared-files if you give permission
+nsh-ios start in nsh-ios-documents and can nsh-pick-folder
+nsh-app-files keeps work the hns-app can use
+nsh-mobile keeps hns-enabled choose on this computer
+hns-bash and host program need a host shell
+nsh-covenant asks system nsh-sudo for a root shell
+nsh-host-rights say what the program can do
+nsh-file-permission say what each file let you do
+
+# Talk with an agent
+
+on nsh-desktop open the directory where you want work
+choose nsh-talk-to-yhwh to start hns-codex in a new nsh-terminal-pane hns-tab
+if hns-unavailable nsh-install-codex and put the command on hns-path-env
+if hns-codex ask you nsh-codex-login
+use nsh-codex-resume to open an earlier hns-conversation
+hns-lord or hns-claude can run in a nsh-terminal-pane when hns-available
+write a goal a place and how to hns-test the work
+give hns-approval when you choose to let an action go
+nsh-saved-conversations open earlier work
+nsh-samuel has nsh-read-only hns-conversation
+nsh-mobile-chat gives nsh-offline-workspace-help and keeps nsh-local nsh-chat-history
+nsh-desktop-chat-guide shows the host steps
+
+# Read and play
+
+nsh-presence choose how much story you want
+nsh-character say to nsh-abe in nsh-genesis
+nsh-exodus to nsh-mo nsh-samuel to nsh-dave nsh-yue to nsh-josh
+nsh-take-a-walk go with the story as you work
+nsh-inbox read nsh-local letters
+nsh-night-letters need work at night
+nsh-poke-yhwh ask for the next letter
+nsh-attachment open with a letter
+nsh-developer-mode open nsh-all-emails for look
+nsh-verses from nsh-we-the-nameless give words and meaning
+nsh-need-some-help open hns-door to nsh-worlds
+nsh-help-from-god and nsh-help-from-man show their own file and book
+nsh-sinai-books nsh-horeb-books and nsh-fan-mail give things to read
+nsh-song and nsh-nietzsche-family-circus give things to hear and look at
+nsh-new-human-school asks and teach
+nsh-offerings give ways to help
+nsh-email-draft hns-allowed person to choose what to send
+nsh-getting-root read what it means to own the work
+
+# Give work with words
+
+nsh-yhwh-gen start words for a hns-request
+nsh-yhwh-ex asks what you mean
+nsh-yhwh-code write nsh-sudocode
+nsh-yhwh-add makes one hns-prompt out of many
+nsh-yhwh-ld makes one nsh-executable-english hns-script
+nsh-yhwh-lm run it through hns-lord
+nsh-yhwh-mk save a named hns-prompt
+nsh-yhwh-do gives work and asks for rules to keep
+nsh-review-workflow uses person hns-review before hns-accept work
+nsh-record what you hns-request what changed and what to check
+
+# A prompt for the next pair
+
+you help person own their hns-tool
+ask what work they want and where
+nsh-probe
+read rules that live by the work
+use ordinary file names path and program
+show what will change if person need a choice
+keep their other work
+let the person choose hns-approval
+make one part work and hns-test
+nsh-report what changed and what still need work

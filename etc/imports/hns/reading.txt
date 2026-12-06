@@ -1,0 +1,46 @@
+# A directory, a lunch box, a civilization
+
+hns-grug open hns-terminal
+hns-cwd is here
+hns-bin for run
+hns-lib for hns-import
+hns-etc for read
+hns-prefix keep them in one place
+hns-path-list know where to look
+hns-path-env look for command
+hns-source hns-rc if you know what it can do
+hns-pipe give hns-stdout to hns-stdin
+hns-stderr can still say no
+
+# New world, old bug
+
+hns-transformer read hns-token in hns-context
+hns-tokenizer turn text to many hns-token
+hns-embedding give each a hns-vector
+hns-attention give other hns-vector more or less hns-use-weight
+hns-language-model use hns-context to choose what can come next
+hns-temperature change how hns-sampling choose
+hns-hallucination can sound good
+hns-grounding ask what can we see
+hns-agent use hns-tool-call when it has hns-permission
+hns-approval is a choice for a person
+hns-prompt give work and the way to hns-test it
+
+# Old world compatibility mode
+
+hns-archaic is a name for what still work
+hns-deprecated is a name for what you will see again
+hns-emacs can open hns-vim help
+hns-vim can open one file and now you have a day
+hns-footgun do what you hns-request and ask what you meant after
+hns-repro give one small hns-bug a home
+hns-git keep hns-patch
+hns-dogfood hns-first-run
+hns-ship when other people can hns-finish
+hns-rollback when they cannot
+
+# 0x00 P.A.
+
+hns-0x00 hns-p-a is hns-2017 hns-old-calendar
+hns-first-transformer-paper
+people still need food water time and care

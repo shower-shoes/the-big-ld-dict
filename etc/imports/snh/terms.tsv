@@ -1,0 +1,107 @@
+biblical-hebrew	hebrew of old bible text
+gloss	short word or words that help read other word
+verse	part of bible text with own number
+passage	one or more verse read with each other
+text-witness	copy of text that people can see and read
+received-text	text group keep and read from past to now
+masoretic-text	received-text of hebrew bible with letter and sound sign
+consonant-letter	letter for sound other than vowel
+reading-aloud	read with voice
+word-echo	one word call other word to mind by sound or meaning
+wordplay	use word-echo or many meaning for play or meaning
+word-origin	where word comes from and how word change with time
+count-words	count each use of same word in text
+count-passages	count each place where story or word is found
+hapax	word with one use in text group
+pun-proposal	claim that writer made word-echo for play
+reading-note	text about what you see in passage and what it may mean
+plain-gloss	gloss that gives meaning with few words
+translation-choice	choice about how to give same meaning or sound in other language
+literary-image	words that make person think of thing place or act as if here
+simile	literary-image that says how one thing is like other
+narrator	voice that tell story
+story-world	world in story
+story-time	time in story-world
+plot	order of what person do and what may happen in story-time
+story-thread	plot that can be read from one part to other
+doublet	two passage that tell same or like story
+continuity	parts follow one other with sense
+seam	place where parts join and you can see change
+source-map	model that links parts of received-text to source-text
+source-criticism	use evidence in received-text to ask what source-text people used to make it
+scribe	person who write or copy text
+canon	book group that people keep as part of religion
+prophets-section	book group including story and speech by people who speak for god
+verse-art	word and sound with pattern made as art
+writings-section	book group of verse-art story and word about how to live well
+tanakh	canon of hebrew bible with torah prophets-section and writings-section
+pentateuch	torah as five book
+exodus-departure	event of people who leave egypt in bible story
+genesis	first book of pentateuch about start of world and family before exodus-departure
+exodus	book after genesis in pentateuch about exodus-departure and rule at mountain
+deuteronomy	last book of pentateuch with speech from leader before death
+song-of-songs	book of love verse-art in tanakh
+amos-book	book in tanakh with speech about harm and what rich people do
+kings-book	book group in tanakh about power of king and fall of israel and judah
+elohim	biblical-hebrew word for god or gods
+divine-name	name for god
+name-disclosure	story event where god gives divine-name to person
+jahwist	name for source-text with yhwh-name before name-disclosure in a source-map
+elohist	name for source-text where elohim is often used before name-disclosure in source-map
+priestly	name for source-text with order of time family ritual and law in source-map
+deuteronomist	name for source-text with law and speech like deuteronomy in source-map
+r-source	redactor of pentateuch in source-map
+redactor-of-je	redactor in model who joins jahwist and elohist
+documentary-hypothesis	source-map that treats pentateuch as redaction of jahwist elohist priestly and deuteronomist
+source-test	try reading source-text by self for continuity and compare evidence with other source-map
+narrative-claim	claim about what happens in story-world
+historical-claim	claim about world before now
+historical-memory	what group keep of past in story and practice
+archaeological-evidence	evidence from old thing and place people find and study
+conjecture	claim with some reason that can change with more evidence
+horeb	mountain where moses can see fire in exodus
+sinai	mountain where god and people come together and people get law in exodus
+bush	plant with many small hard branch from near ground
+seneh	biblical-hebrew word for bush in exodus and deuteronomy
+burning-bush	bush on fire and still whole in exodus with name seneh
+blessing	word to ask good for other
+joseph	person of genesis whose group can get blessing in deuteronomy
+burning-bush-echo	blessing for joseph that call god one who made home in bush
+nahas	biblical-hebrew word for snake
+eden	garden home of first people in genesis
+snake-in-eden	nahas in eden who can ask about food rule
+forbidden-fruit	fruit that people in eden get rule to not eat
+bare-and-shrewd	word-echo of people with no clothes and animal good at how to go around rule
+staff-serpent	nahas that comes from moses stick in exodus
+copper	red brown metal that can carry heat or electricity well
+tin	soft light color metal used with other metal
+bronze	metal made by mix of copper and tin
+bronze-serpent	nahas of bronze put above people in story of help from harm
+nehushtan	name for bronze-serpent that king did break in kings-book
+hasen	biblical-hebrew word the ivory in song-of-songs
+ivory-tower	tower of ivory in simile for neck in song-of-songs
+ivory-beds	soft place to sleep with ivory on it in amos-book
+modern-ivory-tower	simile for people who study far from life of other people
+covenant	bond with a promise and rule between people or between people and god
+sabbath	day to stop work as rule and sign in torah
+creation-rest	keep sabbath because god stop work after make world in exodus
+release-rest	keep sabbath because people remember slavery and how they got free from egypt in deuteronomy
+levi	person in genesis whose family has work in religion
+levite	member of group named for levi with work in religion
+aaron	brother of moses and priest in exodus
+aaronide	member of priest group that claim family from aaron
+levite-exodus	conjecture that small group of levite bring historical-memory of exodus-departure to israel
+exile	forced move from home land by other group
+return-from-exile	move of people from place of exile back to home land
+reform	change of rule or practice that people say makes it better
+reception-history	history of how later people read and use old text
+richard-elliott-friedman	person who writes about bible source-criticism redaction and history
+long-j-conjecture	richard-elliott-friedman claim that jahwist story-thread goes from genesis to kings-book
+king-david	king of israel and father of next king in kings-book
+solomon	king after king-david in kings-book
+gihon	name of river in genesis and place where solomon made king in kings-book
+divine-presence	way you can see and hear god or see what god do in story-world
+divine-withdrawal	person can see or hear less of god as story-time goes on
+we-the-nameless	book that reads bible with translation-choice wordplay and reading-note
+snh	seneh nahas hasen
+snh-names-hasen	name of snh that has snh in name
