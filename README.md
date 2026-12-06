@@ -5,7 +5,7 @@ The Nameless · 0x0A P.A.
 | Target | Output |
 | --- | --- |
 | `make website` | `dist/index.html` |
-| `make serve` | Local preview at `http://127.0.0.1:8000/` |
+| `make serve` | Local preview at `http://127.0.0.1:8451/` |
 | `make book` | `build/human-nature-slang.pdf` |
 | `make ebook` | `build/human-nature-slang.epub` |
 | `make dict` | `etc/dict/` |
