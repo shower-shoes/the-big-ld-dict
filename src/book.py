@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Check the lexicon and build the seven linked readers with Python's standard library."""
 
+from __future__ import annotations
+
 import argparse
 from dataclasses import dataclass
 from html import escape
@@ -36,12 +38,12 @@ BOOKS = (
     Book("hns", "worse-is-better/human-nature-slang", "Human Nature Slang", "HNS", ">_"),
     Book("nsh", "the-third-mountain/nsh", "NSHhнη", "NSH", "山三"),
     Book("snh", "the-old-books/seneh-nahas-hasen", "Seneh · Nahas · Hasen", "SNH", "סנה"),
-    Book("hsn", "thedynamiclinker/humans-science-nature", "Humans, Science, Nature", "HSN", "⋮"),
+    Book("hsn", "thedynamiclinker/human-says-nonsense", "Humans, Science, Nature", "HSN", "⋮"),
 )
 BOOK = {book.key: book for book in BOOKS}
 IMPORTS = {
     "alpha": (), "shn": ("alpha",), "nhs": ("alpha",),
-    "hns": ("alpha",), "nsh": ("alpha", "hns"), "snh": ("alpha",),
+    "hns": ("alpha",), "nsh": ("alpha", "shn", "nhs", "hns"), "snh": ("alpha",),
     "hsn": ("alpha", "shn", "nhs", "hns", "nsh", "snh"),
 }
 LAYERS = (
@@ -51,6 +53,7 @@ LAYERS = (
 )
 CORE = tuple(layer for layer, _ in LAYERS[:5])
 TERM_ID = re.compile(r"[^\s#\x00-\x1f\x7f]+")
+SCOPE = re.compile(r"\s+@\s*\[([a-zA-Z0-9][a-zA-Z0-9_.-]*)\]\s*$")
 VERSION = "0x0A P.A."
 ASSETS = ("book.css", "reader.js")
 WITNESS_FILES = ("concordance.tsv", "witnesses/asm", "witnesses/univ", "witnesses/big-ld-dict.json.gz")
@@ -65,6 +68,14 @@ class Term:
     body: tuple[str, ...]
     layer: str
     book: str
+    scope: str | None = None
+
+
+@dataclass(frozen=True)
+class Definition:
+    body: tuple[str, ...]
+    scope: str | None = None
+    group: str | None = None
 
 
 def lines(path):
@@ -95,6 +106,8 @@ class Lexicon:
         self.layers = {}
         self.chapters = {}
         self.views = {}
+        self.variants = {}
+        self.extensions = {}
         for layer, _ in LAYERS:
             path = sources["alpha"] / f"{layer}.tsv"
             if layer != "common" or path.exists():
@@ -105,50 +118,76 @@ class Lexicon:
             self.chapters["alpha"] = self.reading("alpha", self.views["alpha"], required=False)
         core = {word for layer in CORE for word in self.layers.get(layer, ())}
         self.views["shn"] = core
-        if "shn" in readers:
-            self.chapters["shn"] = self.reading("shn", core)
-        if "nhs" in readers:
-            exports_path = sources["nhs"] / "exports.txt"
-            exports = {word for _, line in lines(exports_path) for word in line.split()}
-            check_tokens(sorted(exports), core, exports_path)
-            if not exports:
-                raise BookError("New Human School must export a vocabulary")
-            self.views["nhs"] = self.closure(exports)
-            self.chapters["nhs"] = self.reading("nhs", self.views["nhs"])
-        for key in ("hns", "nsh", "snh", "hsn"):
+        for key in ("shn", "nhs", "hns", "nsh", "snh", "hsn"):
             if key not in sources:
                 continue
             imports = {
+                "shn": core,
+                "nhs": core,
                 "hns": core,
-                "nsh": core | set(self.layers.get("hns", ())),
+                "nsh": core | {word for word, term in self.terms.items()
+                               if term.book in ("shn", "nhs", "hns")},
                 "snh": self.views["alpha"],
                 "hsn": set(self.terms),
             }[key].copy()
-            self.load(sources[key] / "terms.tsv", key, key, imports)
+            self.load(sources[key] / "terms.tsv", key, key, imports, required=key not in ("shn", "nhs"))
+            for package in sorted((sources[key] / "packages").glob("*.tsv")):
+                self.load(package, key, key, imports, package=True)
             self.load_labels(sources[key] / "labels.tsv", key)
+            roots = set(self.extensions.get(key, ()))
+            if key == "shn":
+                roots.update(core)
+            if key == "nhs" and key in readers:
+                exports_path = sources["nhs"] / "exports.txt"
+                exports = {word for _, line in lines(exports_path) for word in line.split()}
+                check_tokens(sorted(exports), imports, exports_path)
+                if not exports:
+                    raise BookError("New Human School must export a vocabulary")
+                roots.update(exports)
+                imports = self.closure(roots, key)
             if key in readers:
                 self.chapters[key] = self.reading(key, imports)
             used = {word for chapter in self.chapters.get(key, ()) for line in chapter["lines"] for word in line}
-            self.views[key] = self.closure(used | set(self.layers.get(key, ())))
+            self.views[key] = self.closure(used | roots, key)
 
-    def load(self, path, layer, book, allowed, *, required=True):
+    def load(self, path, layer, book, allowed, *, required=True, package=False):
         if not path.exists() and not required:
             return
         entries = self.layers.setdefault(layer, [])
+        count = 0
         for site, key, value in pairs(path):
-            if key in self.terms:
-                raise BookError(f"{site}: duplicate term {key}")
-            body = tuple(value.split())
+            count += 1
+            annotation = SCOPE.search(value)
+            scope = annotation[1] if annotation else None
+            body = tuple((value[:annotation.start()] if annotation else value).split())
+            if scope and (book == "alpha" or (not package and scope != book)):
+                raise BookError(f"{site}: a built-in audience can only append its own scope")
+            if package and (not scope or scope in BOOK):
+                raise BookError(f"{site}: a package needs its own @ [scope]")
             if layer == "atomics":
                 if body or len(key) != 1 or key not in string.punctuation:
                     raise BookError(f"{site}: an atomic is one ASCII punctuation character with no body")
             elif not body:
                 raise BookError(f"{site}: only atomics may have an empty body")
             check_tokens(body, allowed, site)
-            self.terms[key] = Term(body, layer, book)
+            if book != "alpha":
+                self.extensions.setdefault(book, set()).add(key)
+            if key in self.terms:
+                term = self.terms[key]
+                if not scope and not (book == term.book == "alpha" and layer == term.layer != "atomics"):
+                    raise BookError(f"{site}: append an @ [scope] definition for {key}")
+                if key not in allowed or key in body:
+                    raise BookError(f"{site}: invalid alternate definition for {key}")
+                extra = Definition(body, scope, None if book == "alpha" else book)
+                variants = self.variants.setdefault(key, [])
+                if extra in variants or (scope == term.scope and body == term.body):
+                    raise BookError(f"{site}: repeated definition for {key}")
+                variants.append(extra)
+                continue
+            self.terms[key] = Term(body, layer, book, scope)
             allowed.add(key)
             entries.append(key)
-        if required and not entries:
+        if required and not count:
             raise BookError(f"{path}: empty layer")
 
     def load_labels(self, path, book):
@@ -157,8 +196,8 @@ class Lexicon:
         for site, key, label in pairs(path):
             if key not in self.terms or self.terms[key].book != book:
                 raise BookError(f"{site}: label must name an entry owned by this book")
-            if key in self.labels or not label.strip():
-                raise BookError(f"{site}: repeated or empty label for {key}")
+            if key in self.labels or not label or any(char.isspace() for char in label):
+                raise BookError(f"{site}: expected a unique, single-word label for {key}")
             self.labels[key] = label
 
     def reading(self, key, allowed, *, required=True):
@@ -183,24 +222,42 @@ class Lexicon:
             raise BookError(f"{path}: every chapter needs a line")
         return result
 
-    def closure(self, roots):
+    def definitions(self, word, edition=None):
+        term = self.terms[word]
+        group = term.book if term.book != "alpha" else None
+        all_definitions = (Definition(term.body, term.scope, group), *self.variants.get(word, ()))
+        if edition is None:
+            return all_definitions
+        visible = {None, edition, *IMPORTS[edition]}
+        return tuple(item for item in all_definitions if item.group in visible)
+
+    def closure(self, roots, edition=None):
         result = set()
         pending = list(roots)
         while pending:
             word = pending.pop()
             if word not in result:
                 result.add(word)
-                pending.extend(self.terms[word].body)
+                for definition in self.definitions(word, edition):
+                    pending.extend(definition.body)
         return result
 
     def label(self, word):
-        return self.labels.get(word, word.replace("-", " ") if len(word) > 1 else word)
+        return self.labels.get(word, word)
 
-    def payload(self, roots):
+    def payload(self, roots, edition=None):
         return {
-            word: {"label": self.label(word), "body": term.body}
+            word: {"label": self.label(word), "body": term.body, "group": term.book,
+                   "definitions": [{"body": item.body, "scope": item.scope, "group": item.group}
+                                   for item in self.definitions(word, edition)]}
             for word, term in self.terms.items() if word in roots
         }
+
+    def dictionary_view(self, key):
+        view = self.views[key]
+        if key in ("alpha", "nhs", "shn"):
+            return view
+        return self.closure(view | self.views["shn"], key)
 
 
 def json_text(data):
@@ -409,6 +466,8 @@ class Reader:
         layers = LAYERS if book.key in ("alpha", "shn", "nhs") else (
             (book.key, "New words"), ("imports", "Words used here"),
         )
+        if book.key == "nhs":
+            layers = (*layers, ("nhs", "New words"))
         view = lex.views[book.key]
         parts = []
         for layer, title in layers:
@@ -420,8 +479,12 @@ class Reader:
             for word in ids:
                 if word not in view:
                     continue
-                entry = lex.terms[word]
-                body = self.passage(entry.body) if entry.body else '<span class="atomic">∎</span>'
+                senses = []
+                for definition in lex.definitions(word, book.key):
+                    body = self.passage(definition.body) if definition.body else '<span class="atomic">∎</span>'
+                    scope = f' <small class="scope">@ [{escape(definition.scope)}]</small>' if definition.scope else ""
+                    senses.append(f"<span>{body}{scope}</span>")
+                body = '<br>'.join(senses)
                 witnesses = ""
                 if book.key == "alpha":
                     witnesses = " ".join(
@@ -501,7 +564,7 @@ class Reader:
             portal_css = '<link rel="stylesheet" href="portal.css">'
             toc = ""
         display = f"{book.title} · α Ω" if key == "alpha" else book.title
-        data = json_text(lex.payload(lex.views[key]))
+        data = json_text(lex.payload(lex.views[key], key))
         apparatus = self.extras(book)
         return f"""<!doctype html>
 <html lang="en">
@@ -530,7 +593,7 @@ class Reader:
 <footer><a href="{site}">{escape(BOOK[self.home].title)}</a></footer>
 <dialog id="definition" aria-labelledby="definition-title">
 <div class="dialog-tools"><button type="button" id="definition-back">Back</button><form method="dialog"><button type="submit">Close</button></form></div>
-<h2 id="definition-title"></h2><p id="definition-body"></p><a id="entry-link">Go to dictionary entry</a>
+<h2 id="definition-title"></h2><div id="definition-body"></div><a id="entry-link">Go to dictionary entry</a>
 </dialog>
 <script id="lexicon" type="application/json">{data}</script>
 </body>
@@ -565,7 +628,18 @@ class Reader:
 def app_export(lexicon):
     chapters = lexicon.chapters["nsh"]
     words = (word for chapter in chapters for line in chapter["lines"] for word in line)
-    return json_text({"chapters": chapters, "terms": lexicon.payload(lexicon.closure(words))}) + "\n"
+    return json_text({"chapters": chapters, "terms": lexicon.payload(lexicon.closure(words, "nsh"), "nsh")}) + "\n"
+
+
+def graph_export(lexicon):
+    audiences = {key: sorted(lexicon.dictionary_view(key)) for key in IMPORTS if key in lexicon.chapters}
+    labels = {word for view in audiences.values() for word in view}
+    return json_text({
+        "terms": lexicon.payload(labels),
+        "audiences": audiences,
+        "imports": IMPORTS,
+        "readings": lexicon.chapters,
+    }) + "\n"
 
 
 def notes_source(folder):
@@ -583,9 +657,7 @@ def note_name(word):
 def export_dictionary(lexicon, key):
     folder = PROJECT / "etc/dict"
     manifest = PROJECT / "build/dict-files.json"
-    view = set(lexicon.views[key])
-    if key not in ("alpha", "nhs", "shn"):
-        view.update(lexicon.views["shn"])
+    view = lexicon.dictionary_view(key)
     names = {word: note_name(word) for word in view}
 
     def link(word):
@@ -602,10 +674,15 @@ def export_dictionary(lexicon, key):
         for path in folder.iterdir():
             if path.is_symlink() or not path.is_file() or path.name not in current | previous:
                 raise BookError(f"unexpected entry in generated dictionary: {path}")
-    for word, entry in lexicon.terms.items():
+    for word in lexicon.terms:
         if word in view:
-            body = " ".join(map(link, entry.body)) if entry.body else "∎"
-            write(folder / names[word], f"# {lexicon.label(word)}\n\n{body}\n".encode())
+            bodies = []
+            for definition in lexicon.definitions(word, key):
+                body = " ".join(map(link, definition.body)) if definition.body else "∎"
+                suffix = f" @ [{definition.scope}]" if definition.scope else ""
+                bodies.append(body + suffix)
+            write(folder / names[word], f"# {lexicon.label(word)}\n\n".encode() +
+                  ("\n".join(bodies) + "\n").encode())
     for name in previous - current:
         if note_name(name) == name or re.fullmatch(r"_[a-f0-9]+", name):
             (folder / name).unlink(missing_ok=True)
@@ -639,23 +716,30 @@ def sync_projects():
                 files.extend(("reading.txt", "exports.txt", "SOURCES.md", "sources.md"))
                 if key == "alpha":
                     files.extend(WITNESS_FILES)
+            files.extend(str(path.relative_to(source)) for path in sorted((source / "packages").glob("*.tsv")))
             for name in files:
                 if (source / name).is_file():
                     write(project / "etc/imports" / key / name, (source / name).read_bytes())
         print(f"Updated build tools and imported vocabulary in {project}")
+    playground = workspace / "thedynamiclinker/super-human-nonsense"
+    if (playground / "scripts/reader.py").is_file():
+        sources = {key: project / "etc" for key, project in projects.items()}
+        graph = graph_export(Lexicon(sources, set(sources)))
+        write(playground / "etc/graph.json", graph.encode())
+        print(f"Updated shared dictionary snapshot in {playground}")
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("check", "website", "book", "ebook", "dict", "trace", "sync"))
+    parser.add_argument("command", choices=("check", "website", "book", "ebook", "dict", "trace", "sync", "graph"))
     parser.add_argument("term", nargs="?")
     parser.add_argument("--output", type=Path, help="override the site directory or PDF/EPUB path")
     parser.add_argument("--app", type=Path, help="also write the NSH or HSN build's help JSON to this path")
     args = parser.parse_args()
     if (args.command == "trace") != (args.term is not None):
         parser.error("trace requires a term and the other commands take no term")
-    if args.output and args.command not in ("website", "book", "ebook"):
-        parser.error("--output applies to website, book and ebook")
+    if args.output and args.command not in ("website", "book", "ebook", "graph"):
+        parser.error("--output applies to website, book, ebook and graph")
     if args.app and args.command != "website":
         parser.error("--app applies to website")
     try:
@@ -691,12 +775,20 @@ def main():
             print(output)
         elif args.command == "dict":
             export_dictionary(lexicon, key)
+        elif args.command == "graph":
+            graph = graph_export(lexicon)
+            if args.output:
+                write(args.output, graph.encode())
+            else:
+                sys.stdout.write(graph)
         elif args.command == "trace":
             check_tokens([args.term], lexicon.terms, "trace")
-            closure = lexicon.closure([args.term])
-            for word, term in lexicon.terms.items():
+            closure = lexicon.closure([args.term], key)
+            for word in lexicon.terms:
                 if word in closure:
-                    print(f"{word}\t{' '.join(term.body)}")
+                    for definition in lexicon.definitions(word, key):
+                        suffix = f" @ [{definition.scope}]" if definition.scope else ""
+                        print(f"{word}\t{' '.join(definition.body)}{suffix}")
         else:
             print(f"{len(lexicon.terms)} linked terms · {len(lexicon.layers['atomics'])} punctuation atomics")
     except (OSError, ValueError) as error:

@@ -8,65 +8,65 @@ nsh-workspace	workspace
 nsh-pane	pane
 nsh-directory-field	location
 nsh-filter	filter
-nsh-working-directory	working directory
+nsh-working-directory	working-directory
 nsh-expand	unfold
 nsh-enter-place	enter
-nsh-parent-directory	parent directory
+nsh-parent-directory	parent-directory
 nsh-dot	.
 nsh-tilde	~
-nsh-working-bookmark	working bookmark
+nsh-working-bookmark	working-bookmark
 nsh-at	@
 nsh-slash	/
-nsh-folder-view	folder view
-nsh-navigation-boundary	navigation boundary
+nsh-folder-view	folder-view
+nsh-navigation-boundary	navigation-boundary
 nsh-phone-small	phone
 hns-more	larger
 nsh-tablet	tablet
-nsh-pick-folder	Open folder…
-nsh-open-folder-as-root	Open folder as /
-nsh-back-to-workspace	Back to workspace
+nsh-pick-folder	Open-folder…
+nsh-open-folder-as-root	Open-folder-as-/
+nsh-back-to-workspace	Back-to-workspace
 hns-had-to	requirement
 hns-file-search	search
 nsh-plain	Plain
-nsh-named-thing	named thing
-nsh-add-name	Add name
+nsh-named-thing	named-thing
+nsh-add-name	Add-name
 nsh-civilized	Civilized
 hns-layout	layout
 nsh-anarchic	Anarchic
 hns-visible	shown
 nsh-architecture	.arch
-nsh-custom-place	custom place
-nsh-custom-name	custom name
+nsh-custom-place	custom-place
+nsh-custom-name	custom-name
 nsh-all	All
-nsh-prefix-profile	prefix profile
+nsh-prefix-profile	prefix-profile
 hns-enabled	enabled
 nsh-places	Places
 nsh-enable-prefix	Enable
 nsh-disable-prefix	Disable
 nsh-filename	filename
-nsh-find-names	Find names
+nsh-find-names	Find-names
 hns-cwd-current	current
 nsh-prefixes-var	PREFIXES
-nsh-root-bashrc	Root Enterprise etc/bashrc
+nsh-root-bashrc	Root-Enterprise-etc/bashrc
 nsh-load-prefixes	load_prefixes
 nsh-add-prefix	add_prefix
 hns-disabled	disable
 nsh-del-prefix	del_prefix
-nsh-import-name	import NAME
-nsh-name-command	yhwh name
+nsh-import-name	import-NAME
+nsh-name-command	yhwh-name
 nsh-shortcut	shortcut
-nsh-hotkeys	Keyboard bindings
-nsh-keys-help	Help and shortcuts
+nsh-hotkeys	Keyboard-bindings
+nsh-keys-help	Help-and-shortcuts
 nsh-command-palette	Commands
 nsh-settings	Settings
-nsh-file-reload	Reload from disk
+nsh-file-reload	Reload-from-disk
 nsh-autosave	autosave
 nsh-conflict	conflict
 hns-removed	removed
 nsh-trash	Trash
-nsh-move-change	move or rename
+nsh-move-change	move-or-rename
 nsh-copy	copy
-nsh-live-preview	Live Preview
+nsh-live-preview	Live-Preview
 nsh-source-view	Source
 nsh-reading-view	Reading
 nsh-search	search
@@ -76,7 +76,7 @@ nsh-image	image
 nsh-video	video
 hns-page	pages
 nsh-pdf	PDF
-nsh-share-file	Export or share file…
+nsh-share-file	Export-or-share-file…
 nsh-keyboard	keyboard
 nsh-terminal-pane	Terminal
 nsh-initial	Initial
@@ -86,8 +86,8 @@ nsh-letters	Letters
 nsh-logo	Logo
 nsh-logos	logos
 nsh-tile	tile
-nsh-script-grid	script grid
-nsh-run-in-shell	Run in shell
+nsh-script-grid	script-grid
+nsh-run-in-shell	Run-in-shell
 nsh-shaddai	Shaddai
 nsh-desktop	desktop
 nsh-three	Three
@@ -95,26 +95,26 @@ hns-linux	linux
 nsh-sinammon	Sinammon
 nsh-local	local
 nsh-obsidian-host	Obsidian
-nsh-obsidian	YHWH for Obsidian
+nsh-obsidian	YHWH-for-Obsidian
 nsh-vault	vault
 nsh-android	Android
 nsh-ios	iOS
 nsh-mobile	mobile
-nsh-app-files	App files
-nsh-android-shared-files	Android shared storage
-nsh-ios-documents	iOS Documents
+nsh-app-files	App-files
+nsh-android-shared-files	Android-shared-storage
+nsh-ios-documents	iOS-Documents
 hns-conversation	chat
-nsh-talk-to-yhwh	Talk to YHWH
-nsh-install-codex	install Codex
+nsh-talk-to-yhwh	Talk-to-YHWH
+nsh-install-codex	install-Codex
 hns-enter	enter
-nsh-codex-login	codex login
+nsh-codex-login	codex-login
 hns-past-step	prior
-nsh-codex-resume	codex resume
-nsh-desktop-chat-guide	Desktop chat guide
+nsh-codex-resume	codex-resume
+nsh-desktop-chat-guide	Desktop-chat-guide
 nsh-chat-history	History
-nsh-offline-workspace-help	offline workspace help
-nsh-mobile-chat	mobile chat
-nsh-saved-conversations	Saved conversations
+nsh-offline-workspace-help	offline-workspace-help
+nsh-mobile-chat	mobile-chat
+nsh-saved-conversations	Saved-conversations
 nsh-presence	Presence
 nsh-yhwh-ness	YHWH-ness
 nsh-character	character
@@ -129,85 +129,85 @@ nsh-read-only	read-only
 nsh-samuel	Samuel
 nsh-yue	曰
 nsh-inbox	Inbox
-nsh-poke-yhwh	Poke YHWH
+nsh-poke-yhwh	Poke-YHWH
 hns-switch	switch
 nsh-developer-mode	ιχ
-nsh-all-emails	All emails
-nsh-take-a-walk	Take a walk
+nsh-all-emails	All-emails
+nsh-take-a-walk	Take-a-walk
 hns-speech	voices
 nsh-worlds	worlds
 hns-door	doors
-nsh-need-some-help	Need Some Help?
-nsh-sinai-books	Sinai books
-nsh-horeb-books	Horeb books
-nsh-fan-mail	Fan mail
+nsh-need-some-help	Need-Some-Help?
+nsh-sinai-books	Sinai-books
+nsh-horeb-books	Horeb-books
+nsh-fan-mail	Fan-mail
 hns-draft	draft
 nsh-offerings	Offerings
 nsh-song	song
-nsh-nietzsche-family-circus	Nietzsche Family Circus
+nsh-nietzsche-family-circus	Nietzsche-Family-Circus
 hns-comments	comments
 nsh-verses	Verses
-nsh-we-the-nameless	We The Nameless
+nsh-we-the-nameless	We-The-Nameless
 hns-cross	cross
 hns-card	cards
 hns-question	questions
-nsh-new-human-school	New Human School
-nsh-executable-english	executable English
+nsh-new-human-school	New-Human-School
+nsh-executable-english	executable-English
 nsh-sudocode	Sudocode
-nsh-yhwh-gen	yhwh gen
-nsh-yhwh-ex	yhwh ex
+nsh-yhwh-gen	yhwh-gen
+nsh-yhwh-ex	yhwh-ex
 hns-write-again	rewrite
-nsh-yhwh-code	yhwh code
-nsh-yhwh-add	yhwh add
-nsh-yhwh-do	yhwh do
+nsh-yhwh-code	yhwh-code
+nsh-yhwh-add	yhwh-add
+nsh-yhwh-do	yhwh-do
 hns-english	english
-nsh-yhwh-ld	yhwh ld
-nsh-yhwh-lm	yhwh lm
-nsh-yhwh-mk	yhwh mk
+nsh-yhwh-ld	yhwh-ld
+nsh-yhwh-lm	yhwh-lm
+nsh-yhwh-mk	yhwh-mk
 hns-accept	accepting
 hns-review	review
-nsh-review-workflow	review workflow
+nsh-review-workflow	review-workflow
 hns-happen	happened
 nsh-record	record
-nsh-host-rights	host rights
+nsh-host-rights	host-rights
 nsh-sudo	sudo
-nsh-covenant	cvnt · Covenant
+nsh-covenant	cvnt-·-Covenant
 hns-guide	guides
-nsh-getting-root	Getting Root
-nsh-owner-goal	own your tools
-nsh-ai-goal	ask for help and keep choice
+nsh-getting-root	Getting-Root
+nsh-owner-goal	own-your-tools
+nsh-ai-goal	ask-for-help-and-keep-choice
 hns-alongside	alongside
-nsh-story-goal	work can have a story
-nsh-probe	check first
+nsh-story-goal	work-can-have-a-story
+nsh-probe	check-first
 nsh-report	report
-nsh-nsh-guide	NSH guide
-nsh-cli-help	yhwh help nsh [WORD]
-nsh-tty-help	:nsh [WORD]
-nsh-work-example	work and hello
-nsh-create-place-example	yhwh name create . place civ work
-nsh-create-all-example	yhwh name create work thing all hello
-nsh-enable-example	yhwh name enable work
+nsh-nsh-guide	NSH-guide
+nsh-cli-help	yhwh-help-nsh-[WORD]
+nsh-tty-help	:nsh-[WORD]
+nsh-work-example	work-and-hello
+nsh-create-place-example	yhwh-name-create-.-place-civ-work
+nsh-create-all-example	yhwh-name-create-work-thing-all-hello
+nsh-enable-example	yhwh-name-enable-work
 nsh-hello-example	hello
 nsh-mobile-prefix-file	/.yhwh/etc/prefixes
 nsh-unix-prefix-file	~/.config/root/prefixes
 nsh-root-bashrc-override	YHWH_ROOT_BASHRC
-nsh-night-letters	night letters
-nsh-email-draft	mail draft
+nsh-night-letters	night-letters
+nsh-email-draft	mail-draft
 nsh-help-from-god	God
 nsh-help-from-man	Man
-nsh-shell-install	Shell & installation
+nsh-shell-install	Shell-&-installation
 nsh-bshrc-file	bshrc
-nsh-manage-bshrc	Manage ~/.bshrc
-nsh-key-path	keyboard PATH
-nsh-move-multiselect	move many things
+nsh-manage-bshrc	Manage-~/.bshrc
+nsh-key-path	keyboard-PATH
+nsh-move-multiselect	move-many-things
 nsh-attachment	attachment
-nsh-original-file	original file
-nsh-recovery-text	recovery draft
-nsh-system-opener	system opener
-nsh-file-permission	file permission
-nsh-preview-option	open preference
+nsh-original-file	original-file
+nsh-recovery-text	recovery-draft
+nsh-system-opener	system-opener
+nsh-file-permission	file-permission
+nsh-preview-option	open-preference
 hns-understand	knows
 hns-unavailable	missing
-nsh-hello-function	hello() { printf '%s\n' hello; }
-nsh-open-desktop-example	yhwh open default .
-nsh-open-tty-example	yhwh open tty .
+nsh-hello-function	hello()-{-printf-'%s\n'-hello;-}
+nsh-open-desktop-example	yhwh-open-default-.
+nsh-open-tty-example	yhwh-open-tty-.

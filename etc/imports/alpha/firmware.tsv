@@ -20,7 +20,6 @@ yes	is
 be	is
 am	is
 are	is
-less-than	less
 other	not this
 one	this
 the	this
@@ -33,7 +32,6 @@ as	same
 also	and
 but	and distinct
 true	is and not not
-rather-than	and not
 nothing	no thing
 unless	if not
 that	other
@@ -60,7 +58,6 @@ for	to
 between	at from this to that
 change	from this to other
 many	more than one
-greater-than	more
 multiple	more than one
 >	more
 bit	either one or none
@@ -74,7 +71,6 @@ me	self
 you	other self
 without	not with
 have	with self
-without-not	with not
 here	this place
 there	that place
 toward	to place
@@ -206,7 +202,6 @@ kinds	many kind
 them	they
 seven	six and one
 us	we
-happen-to	happen to
 very	more than usual
 strange	not usual
 common	usual for many
@@ -372,7 +367,6 @@ future	after now
 last	after all other
 version	same kind thing after change
 follow	move after or move in same path or act by a rule
-old-time	past time
 start	first change
 next	first after this
 got	did get
@@ -484,7 +478,6 @@ depth	size front to back or top to bottom
 sit	stay on bottom
 table	list of row and column
 characters	many character
-let-go	stop hold
 held	did hold
 holds	does hold
 storage	place to store thing
@@ -512,4 +505,4 @@ file	named digital thing computer can open read or write
 called	has name or did call
 firmware	software stored with hardware to start machine and make hardware ready
 directory	digital place with names for file or other digital place
-file-system	computer rule to keep file and directory
+filesystem	computer rule to keep file and directory

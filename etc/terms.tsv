@@ -211,3 +211,4 @@ hns-unavailable	not here for use
 nsh-hello-function	hns-bash hns-function named nsh-hello-example that gives one word as hns-stdout
 nsh-open-desktop-example	command to open yhwh nsh-desktop at nsh-dot
 nsh-open-tty-example	command to open nsh-shaddai at nsh-dot
+source	file with signs you can change @ [nsh]
