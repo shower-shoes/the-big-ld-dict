@@ -164,3 +164,6 @@ dialog::backdrop { background: rgb(19 21 29 / .6); }
 .notes table { width: 100%; border-collapse: collapse; }
 .notes th, .notes td { padding: .45rem .65rem; border-bottom: 1px solid var(--rule); text-align: start; vertical-align: top; }
 .notes th { border-bottom-color: var(--ink); }
+
+.scope { color: var(--muted); white-space: nowrap; }
+#definition-body p + p { margin-block-start: .65rem; }

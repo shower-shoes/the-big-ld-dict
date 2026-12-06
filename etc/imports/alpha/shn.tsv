@@ -52,7 +52,6 @@ draw	put marks to make shape
 rubbing	act of rub
 shorter	more short
 lose	have before and not have after
-next-step	step after this
 begins	comes to first state
 origin	first time or place or cause of thing
 suddenly	at first without near signal
@@ -318,7 +317,6 @@ gain	get more good or thing than before
 great	very big or very good
 reciprocity	give good back after other gives good
 should	good or right by rule
-kind-to	act good to other
 nice	good to feel or good to other
 pleasant	feels good
 well	by way with good result
@@ -545,7 +543,6 @@ wet	with water on
 freeze	change water into solid with cold
 land	hard ground with a surface where water can run off
 snow	cold water fall in small white part
-root-plant	plant part below ground get water and keep place
 bread	food made from seed parts with water and heat
 oil	thick liquid from body plant or ground and apart from water
 nostril	hole on nose for air
@@ -618,7 +615,6 @@ standard-human-nature	shared-nature and ways it can change with experience
 human-nature	shared-nature
 ash	small soft dry matter left from fire
 camel	large animal with long neck and one or two hump often used to ride on dry land
-earth-ground	ground on earth
 sun	bright round physical source of light and heat in space near earth
 gravity	cause physical thing fall toward earth
 north	direction toward one marked end of earth turn axis
@@ -680,7 +676,7 @@ night	time when sun down
 sunrise	sun seem to rise
 sunset	sun seem to go down
 yellow	color common in plant flower or drawing of sun
-mud	sand or earth-ground with water
+mud	sand or ground with water
 arm	long body part from side of trunk toward end that grasps
 offspring	new life from parent
 parenting	work of parent to care teach and protect
@@ -728,7 +724,8 @@ orange	color between red and yellow
 hand	part at end of arm with fingers to hold
 arms	many arm
 child	young human or offspring of a parent
-sex	body kind tied to reproduction or act of body touch for pleasure or offspring
+sex	body kind tied to reproduction
+sex	act with body for pleasure or offspring often at cost of sleep
 inherited	did inherit
 born	at or after birth
 uterus	body place where offspring can grow before birth
