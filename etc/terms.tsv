@@ -4,16 +4,26 @@ needs	does need
 sees	does see
 lines	many line
 word-game	play with same or near sound or other meaning of word
-dynamic-linker	tool that helps one word find the other words it needs to show its meaning
-research-paper	text that shows a question a way to study it and what the study found
-year	time of one earth move around sun
-transformer-paper	research-paper that shows hns-transformer and what it can do
-year-zero	year from which a count of year starts
-p-a	count of year with transformer-paper year as year-zero
-ai-apocalypse	time of much change in how people live and do work as hns-ai comes into more parts of life
-door	opening through which one can go into a place or start with one part of a thing
-old-world	ways people live and work from before the ai-apocalypse
-new-world	ways people can live and work together during and after the ai-apocalypse
+dynamic-linker	give each word its other words
+
+research-paper	what we ask did and saw
+
+year	time for earth to go round sun
+
+transformer-paper	research-paper that gives us hns-transformer
+
+year-zero	first year you count from
+
+p-a	count year from transformer-paper
+
+ai-apocalypse	when hns-ai changes how people work
+
+door	place to go in
+
+old-world	before ai-apocalypse
+
+new-world	after ai-apocalypse
+
 tools	many tool
 stories	many story
 rocks	many rock
@@ -23,4 +33,4 @@ wrote	did write
 gave	did give
 cares	does care
 ld-signature	logos-demos
-source	text with work or words that give reason for a claim @ [hsn]
+source	text or work a claim comes from @ [hsn]
