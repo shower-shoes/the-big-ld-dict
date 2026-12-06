@@ -627,8 +627,8 @@ class Reader:
 
 def app_export(lexicon):
     chapters = lexicon.chapters["nsh"]
-    words = (word for chapter in chapters for line in chapter["lines"] for word in line)
-    return json_text({"chapters": chapters, "terms": lexicon.payload(lexicon.closure(words, "nsh"), "nsh")}) + "\n"
+    words = lexicon.dictionary_view("nsh") | lexicon.dictionary_view("hns")
+    return json_text({"chapters": chapters, "terms": lexicon.payload(words, "nsh")}) + "\n"
 
 
 def graph_export(lexicon):
