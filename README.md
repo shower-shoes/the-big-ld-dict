@@ -5,10 +5,13 @@ The Nameless · 0x0A P.A.
 | Target | Output |
 | --- | --- |
 | `make website` | `dist/index.html` |
+| `make serve` | Local preview at `http://127.0.0.1:8000/` |
 | `make book` | `build/human-nature-slang.pdf` |
 | `make ebook` | `build/human-nature-slang.epub` |
 | `make dict` | `etc/dict/` |
 | `make check` | Validate term definitions and reading references |
+
+Run `make serve PORT=8080` to use a different port. Press Ctrl+C to stop the server.
 
 All targets use this checkout's files. The site and dictionary need Python 3.9 or newer and Make. The ebook uses Pandoc for source notes. The PDF also uses LuaLaTeX with the packages in `src/print.tex`, Libertinus Serif and Sans, DejaVu Sans and Sans Mono, and the Noto CJK, Hebrew and Emoji fonts used by the edition.
 
