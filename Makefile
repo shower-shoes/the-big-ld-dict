@@ -12,9 +12,9 @@ website book ebook dict check:
 	$(READER) $@
 
 pdf: book
+	"$(OPEN)" "$(PDF)"
 
 open-pdf: pdf
-	"$(OPEN)" "$(PDF)"
 
 serve: website
 	$(PYTHON) -m http.server "$(PORT)" --bind "$(BIND)" --directory dist
