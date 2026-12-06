@@ -15,15 +15,25 @@ function showTerm(id) {
   entryLink.href = anchor(id);
   back.disabled = historyOfTerms.length < 2;
   body.replaceChildren();
-  for (const token of word.body) {
-    if (body.childNodes.length) body.append(" ");
-    const link = document.createElement("a");
-    link.href = anchor(token);
-    link.dataset.term = token;
-    link.textContent = data[token].label;
-    body.append(link);
+  for (const definition of word.definitions) {
+    const line = document.createElement("p");
+    for (const token of definition.body) {
+      if (line.childNodes.length) line.append(" ");
+      const link = document.createElement("a");
+      link.href = anchor(token);
+      link.dataset.term = token;
+      link.textContent = data[token].label;
+      line.append(link);
+    }
+    if (!definition.body.length) line.textContent = "∎";
+    if (definition.scope) {
+      const tag = document.createElement("small");
+      tag.className = "scope";
+      tag.textContent = `@ [${definition.scope}]`;
+      line.append(" ", tag);
+    }
+    body.append(line);
   }
-  if (!word.body.length) body.textContent = "∎";
 }
 
 if (typeof dialog.showModal === "function") {

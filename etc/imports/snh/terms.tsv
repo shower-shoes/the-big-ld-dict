@@ -36,9 +36,9 @@ verse-art	word and sound with pattern made as art
 writings-section	book group of verse-art story and word about how to live well
 tanakh	canon of hebrew bible with torah prophets-section and writings-section
 pentateuch	torah as five book
-exodus-departure	event of people who leave egypt in bible story
-genesis	first book of pentateuch about start of world and family before exodus-departure
-exodus	book after genesis in pentateuch about exodus-departure and rule at mountain
+exodus	many people leave place together
+genesis	first book of pentateuch about start of world and family before exodus
+exodus	book after genesis in pentateuch about people who leave egypt and rule at mountain @ [snh]
 deuteronomy	last book of pentateuch with speech from leader before death
 song-of-songs	book of love verse-art in tanakh
 amos-book	book in tanakh with speech about harm and what rich people do
@@ -90,7 +90,7 @@ levi	person in genesis whose family has work in religion
 levite	member of group named for levi with work in religion
 aaron	brother of moses and priest in exodus
 aaronide	member of priest group that claim family from aaron
-levite-exodus	conjecture that small group of levite bring historical-memory of exodus-departure to israel
+levite-exodus	conjecture that small group of levite bring historical-memory of exodus to israel
 exile	forced move from home land by other group
 return-from-exile	move of people from place of exile back to home land
 reform	change of rule or practice that people say makes it better
@@ -105,3 +105,4 @@ divine-withdrawal	person can see or hear less of god as story-time goes on
 we-the-nameless	book that reads bible with translation-choice wordplay and reading-note
 snh	seneh nahas hasen
 snh-names-hasen	name of snh that has snh in name
+source	earlier text used to make received-text @ [snh]

@@ -1,4 +1,4 @@
-hns	Human Nature Slang
+hns	Human-Nature-Slang
 hns-tool	tool
 hns-user	user
 hns-owner	owner
@@ -9,7 +9,7 @@ hns-process	process
 hns-input	input
 hns-output	output
 hns-error	error
-hns-status	exit status
+hns-status	exit-status
 hns-value	value
 hns-env	environment
 hns-permission	permission
@@ -26,7 +26,7 @@ hns-stdout	stdout
 hns-message	message
 hns-stderr	stderr
 hns-quote	quote
-hns-path-list	search path
+hns-path-list	search-path
 hns-bin-executable	executable
 hns-path-env	PATH
 hns-bin	bin
@@ -52,7 +52,7 @@ hns-arguments	arguments
 hns-cli	CLI
 hns-gui	GUI
 hns-tui	TUI
-hns-relative	relative path
+hns-relative	relative-path
 hns-cwd	cwd
 hns-view	view
 hns-root	root
@@ -90,7 +90,7 @@ hns-ai	AI
 hns-model	model
 hns-weights	weights
 hns-training	training
-hns-part-of	stand for
+hns-part-of	stand-for
 hns-token	token
 hns-tokenizer	tokenizer
 hns-vector	vector
@@ -100,10 +100,10 @@ hns-use-weight	weight
 hns-attention	attention
 hns-transformer	Transformer
 hns-context	context
-hns-context-window	context window
+hns-context-window	context-window
 hns-prompt	prompt
 hns-likelihood	likelihood
-hns-language-model	language model
+hns-language-model	language-model
 hns-allowed	allow
 hns-sampling	sampling
 hns-from-each-other	among
@@ -116,7 +116,7 @@ hns-sounds	sounds
 hns-hallucination	hallucination
 hns-agent	agent
 hns-grounding	grounding
-hns-tool-call	tool call
+hns-tool-call	tool-call
 hns-approval	approval
 hns-handoff	handoff
 hns-codex	Codex
@@ -125,19 +125,19 @@ hns-claude	Claude
 hns-limit	limits
 hns-act	action
 hns-sandbox	sandbox
-hns-pair-programming	pair programming
+hns-pair-programming	pair-programming
 hns-rollback	rollback
 hns-autocomplete	autocomplete
 hns-smaller	less
 hns-finish	finish
-hns-first-run	first run
+hns-first-run	first-run
 hns-coming	appearing
 hns-year	year
-hns-first-transformer-paper	Attention Is All You Need
+hns-first-transformer-paper	Attention-Is-All-You-Need
 hns-p-a	P.A.
 hns-0x00	0x00
 hns-emacs	Emacs
 hns-vim	Vim
 hns-repl	REPL
-hns-old-calendar	Old Calendar
+hns-old-calendar	Old-Calendar
 hns-2017	2017

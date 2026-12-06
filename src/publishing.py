@@ -18,6 +18,7 @@ LAYERS = {
     "bootloader": "Bootloader",
     "shn": "Standard Human Nature · Kernel Proper",
     "common": "Common words",
+    "nhs": "New words",
     "drivers": "Drivers",
     "arch": "Arch",
 }
@@ -173,7 +174,13 @@ def build_pdf(book, lexicon, output, *, logo=None, notes=None, witnesses=None):
         for layer, words in grouped_terms(book, lexicon):
             parts += [r"\section{" + title(layer) + "}", r"\begin{multicols}{2}\small\raggedright"]
             for word in words:
-                body = passage(lexicon.terms[word].body, link) or r"\textsc{Primitive}"
+                senses = []
+                for definition in lexicon.definitions(word, book.key):
+                    body = passage(definition.body, link) or r"\textsc{Primitive}"
+                    if definition.scope:
+                        body += r" \textcolor{line}{" + title(f"@ [{definition.scope}]") + "}"
+                    senses.append(body)
+                body = r"\newline ".join(senses)
                 label = title(lexicon.label(word))
                 parts.append(rf"\ldentry{{{term_anchor(word)}}}{{{label}}}{{{body}}}")
             parts.append(r"\end{multicols}")
@@ -307,8 +314,13 @@ def build_epub(book, lexicon, output, *, logo=None, notes=None, witnesses=None):
     for name, title, words in dictionary:
         entries = []
         for word in words:
-            body = passage(lexicon.terms[word].body, link) or '<span>Primitive</span>'
-            entries.append(f'<dt id="{term_anchor(word)}">{escape(lexicon.label(word))}</dt><dd>{body}</dd>')
+            senses = []
+            for definition in lexicon.definitions(word, book.key):
+                body = passage(definition.body, link) or '<span>Primitive</span>'
+                if definition.scope:
+                    body += f' <small>@ [{escape(definition.scope)}]</small>'
+                senses.append(f"<dd>{body}</dd>")
+            entries.append(f'<dt id="{term_anchor(word)}">{escape(lexicon.label(word))}</dt>{"".join(senses)}')
         pages.append((name, title, f"<h1>{escape(title)}</h1><dl>{''.join(entries)}</dl>"))
     if notes:
         links = {
