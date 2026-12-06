@@ -211,3 +211,7 @@ hns-unavailable	missing
 nsh-hello-function	hello()-{-printf-'%s\n'-hello;-}
 nsh-open-desktop-example	yhwh-open-default-.
 nsh-open-tty-example	yhwh-open-tty-.
+nsh-eternal	Eternal
+nsh-desktop-eternal-guide	Desktop-Eternal-guide
+nsh-mobile-eternal	mobile-Eternal
+nsh-shaddai-eternal	:eternal
