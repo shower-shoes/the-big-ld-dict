@@ -141,3 +141,4 @@ hns-vim	hns-editor whose key can mean move or change text
 hns-repl	program that read command do it show answer and do that again
 hns-old-calendar	a way of count of hns-year used before now
 hns-2017	hns-year in hns-old-calendar when people can first read hns-first-transformer-paper
+source	text a computer can read as hns-code @ [hns]
