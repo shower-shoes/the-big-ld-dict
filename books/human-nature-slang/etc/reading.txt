@@ -1,0 +1,33 @@
+# Here
+
+open hns-terminal . hns-cwd .
+hns-prefix . one place .
+hns-bin for run . hns-lib for hns-import . hns-etc for read .
+hns-path-env . where shell look for command .
+
+# Pipe
+
+hns-stdout of one program . hns-stdin of other . hns-pipe .
+hns-stderr can still talk .
+
+# What come next
+
+hns-tokenizer turn text into hns-token .
+hns-transformer . hns-attention .
+hns-language-model guess what come next .
+hns-prompt ask for work . hns-agent can do work .
+hns-approval . person say yes or no .
+hns-hallucination . look at thing .
+
+# You go first
+
+hns-bug . find small hns-repro .
+hns-patch . hns-test .
+hns-dogfood . hns-ship .
+hns-footgun . hns-rollback .
+hns-deprecated . still run .
+
+# 0x00 P.A.
+
+hns-first-transformer-paper .
+hns-0x00 hns-p-a . hns-2017 hns-old-calendar .
