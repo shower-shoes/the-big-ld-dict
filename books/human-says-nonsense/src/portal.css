@@ -1,0 +1,247 @@
+.hsn {
+  --portal-dark: #171a24;
+  --portal-light: #f9f8f3;
+  --portal-hint: #ccd4ff;
+  --portal-accent: #ad352d;
+  --portal-edge: #c6c7cb;
+  background: var(--portal-light);
+}
+
+.portal-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  padding: clamp(1.5rem, 5vw, 5rem);
+  margin-block: 1.25rem 0;
+  background: var(--portal-dark);
+  color: #fff;
+}
+
+.portal-hero h1 {
+  max-width: 11ch;
+  line-height: .99;
+  font-size: clamp(3rem, 8vw, 7rem);
+}
+
+.portal-edition, .portal-door h3 span, .portal-route, .portal-actions {
+  font: 500 .86rem/1.5 var(--mono);
+  letter-spacing: .015em;
+}
+
+.portal-edition {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .9rem;
+  color: var(--portal-hint);
+  margin: 0 0 1.2rem;
+}
+
+.portal-edition span {
+  color: #ffb09f;
+}
+
+.portal-text p {
+  max-width: 62ch;
+  margin: .5rem 0;
+}
+
+.portal-text p:first-letter,
+.portal-text [data-term="."] + .word {
+  text-transform: capitalize;
+}
+
+.portal-hero .portal-text {
+  margin-block: 1.5rem;
+  color: #f2f1ec;
+}
+
+.portal-hero .word:hover,
+.portal-hero .word:focus-visible {
+  color: var(--portal-hint);
+}
+
+.portal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1.2rem;
+}
+
+.portal-actions a {
+  color: var(--portal-hint);
+}
+
+.portal-actions .portal-action {
+  display: inline-block;
+  padding: .62rem .9rem;
+  background: #d6deff;
+  color: #171a24;
+  text-decoration: none;
+}
+
+.portal-actions .portal-action:hover,
+.portal-actions .portal-action:focus-visible {
+  background: white;
+  text-decoration: underline;
+}
+
+.portal-trace {
+  position: relative;
+  justify-self: center;
+  width: 100%;
+  max-width: 14rem;
+}
+
+.portal-trace ol {
+  list-style: none;
+  display: grid;
+  gap: 1.15rem;
+  padding: 0;
+  margin: 0;
+}
+
+.portal-trace li {
+  position: relative;
+  min-width: 0;
+}
+
+.portal-trace li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset: auto auto -1.15rem 1.9rem;
+  height: 1.15rem;
+  border-left: 1px solid #939eb9;
+}
+
+.portal-trace .word {
+  display: block;
+  font: clamp(1.3rem, 3vw, 2.2rem)/1.1 var(--mono);
+  border: 1px solid #939eb9;
+  padding: .6rem 1rem;
+  color: var(--portal-hint);
+}
+
+.portal-trace .word:hover,
+.portal-trace .word:focus-visible {
+  background: #262f4b;
+}
+
+.portal-trace li:last-child .word {
+  color: #ffb09f;
+}
+
+.portal-doors,
+.portal-closing {
+  padding-block: clamp(1.8rem, 4.5vw, 3.8rem);
+}
+
+.portal-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--portal-edge);
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.portal-door {
+  display: flex;
+  flex-direction: column;
+  gap: .65rem;
+  padding: clamp(1rem, 2.4vw, 1.65rem);
+  border-right: 1px solid var(--portal-edge);
+  border-bottom: 1px solid var(--portal-edge);
+  min-width: 0;
+}
+
+.portal-door h3 {
+  display: grid;
+  gap: .45rem;
+  margin: 0;
+  font: 400 clamp(1.38rem, 2.5vw, 2.1rem)/1.08 var(--serif);
+}
+
+.portal-door h3 span {
+  color: var(--portal-accent);
+}
+
+.portal-route {
+  align-self: start;
+  margin-top: auto;
+  padding-top: .25rem;
+}
+
+.portal-closing {
+  border-top: 1px solid var(--portal-edge);
+}
+
+.portal-closing .portal-text {
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+}
+
+.portal-text .word:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 56rem) {
+  .portal-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 38rem) {
+  .portal-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-trace {
+    justify-self: stretch;
+    max-width: none;
+  }
+
+  .portal-trace ol {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .5rem;
+  }
+
+  .portal-trace li:not(:last-child)::after {
+    inset: 50% -.5rem auto auto;
+    width: .5rem;
+    height: 0;
+    border: 0;
+    border-top: 1px solid #939eb9;
+  }
+
+  .portal-trace .word {
+    padding: .55rem .35rem;
+    text-align: center;
+  }
+
+  .portal-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .portal-hero {
+    color: black;
+    background: white;
+    break-after: page;
+  }
+
+  .portal-hero .portal-text,
+  .portal-edition,
+  .portal-edition span {
+    color: black;
+  }
+
+  .portal-actions,
+  .portal-route,
+  .portal-trace {
+    display: none;
+  }
+
+  .portal-door {
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 100" role="img" aria-labelledby="title">
+  <title id="title">Logos Demos geometric LD mark</title>
+  <!-- The two congruent L shapes from We the Nameless, ld-logo.tex. -->
+  <path fill="#13151d" transform="scale(.9 1)" d="M4 4H18V82H69V96H4ZM31 4H96V96H82V18H31Z"/>
+</svg>

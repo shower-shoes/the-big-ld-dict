@@ -1,0 +1,225 @@
+biblical-hebrew	hebrew in bible
+
+gloss	few words for what one word mean
+
+verse	part of bible with number
+
+passage	one or more verse
+
+text-witness	copy you can read
+
+received-text	text a group keeps
+
+masoretic-text	hebrew bible with sound marks
+
+consonant-letter	letter not vowel
+
+reading-aloud	read with voice
+
+word-echo	one word makes you hear other
+
+wordplay	play with sound or meaning
+
+word-origin	where word comes from
+
+
+count-words	count same word
+
+count-passages	count places in text
+
+hapax	word that shows up one time
+
+pun-proposal	maybe writer meant the joke
+
+reading-note	what you see and what you think
+
+plain-gloss	meaning in few words
+
+translation-choice	which word in other language
+
+literary-image	words that make you see
+
+simile	this thing like that
+
+narrator	voice that tells story
+
+story-world	place in story
+
+story-time	time in story-world
+plot	what happens in order
+
+story-thread	plot in many places
+
+doublet	same story two times
+
+continuity	story parts stay one story
+
+seam	line where parts join
+
+source-map	guess where each part comes from
+
+
+source-criticism	look for old text inside later text
+
+scribe	person who can write or copy
+
+
+canon	books a religion keeps
+
+prophets-section	books of people who speak for god
+
+
+verse-art	sound and word play
+
+writings-section	other books of story word and verse-art
+
+tanakh	torah prophets-section writings-section
+
+pentateuch	five books of torah
+
+exodus	when many people leave together
+
+genesis	first book of pentateuch
+
+exodus	book after genesis in pentateuch about people who leave egypt and rule at mountain @ [snh]
+deuteronomy	last book of pentateuch
+
+song-of-songs	love verse-art in tanakh
+
+amos-book	bible book with rich people at rest
+
+
+kings-book	rise and fall of king
+
+elohim	biblical-hebrew for god or gods
+
+divine-name	god name
+
+name-disclosure	god says god name
+
+jahwist	source with yhwh-name before name-disclosure
+
+elohist	source with elohim before name-disclosure
+
+priestly	source with count family and ritual
+
+deuteronomist	source with law like deuteronomy
+
+r-source	who joins the pentateuch
+
+redactor-of-je	who joins jahwist and elohist
+
+documentary-hypothesis	pentateuch has jahwist elohist priestly deuteronomist
+
+source-test	read source by self and see if it holds together
+
+narrative-claim	what happens in story-world
+
+historical-claim	what did happen before now
+
+
+historical-memory	old act that people still tell
+
+archaeological-evidence	old thing from earth you can look at
+
+
+conjecture	guess with reason
+
+horeb	mountain where moses can see fire
+
+
+sinai	mountain where people get law
+
+bush	plant with many branch near ground
+
+seneh	biblical-hebrew word for bush
+
+burning-bush	seneh on fire still whole
+
+blessing	ask good for other
+
+joseph	man in genesis with blessing in deuteronomy
+
+burning-bush-echo	blessing from one who live in bush
+
+nahas	snake
+
+eden	garden home in genesis
+
+snake-in-eden	nahas who ask about rule
+
+forbidden-fruit	fruit with rule do not eat
+
+bare-and-shrewd	people with no clothes snake with way round rule
+
+staff-serpent	stick then nahas
+
+copper	red brown metal
+
+tin	soft light color metal
+
+bronze	copper with tin
+
+bronze-serpent	nahas of bronze
+
+nehushtan	bronze-serpent king did break
+
+hasen	the ivory
+
+ivory-tower	neck like tower in song-of-songs
+
+ivory-beds	soft place to sleep with ivory
+
+
+modern-ivory-tower	study far from life of other people
+
+
+covenant	promise and rule in a bond
+
+sabbath	day to stop work
+
+creation-rest	god made world then did rest
+
+release-rest	people forced to work then free
+
+
+levi	man in genesis with priest family
+
+levite	member of levi group
+
+aaron	brother of moses and priest
+
+aaronide	priest who says aaron is family
+
+levite-exodus	guess levite leave egypt and tell israel
+
+
+exile	forced out of home land
+
+return-from-exile	go home after exile
+
+reform	change rule to make it better
+
+reception-history	how people use old text later
+
+richard-elliott-friedman	person who can find old text in bible
+
+
+long-j-conjecture	guess that jahwist goes from genesis to kings-book
+
+king-david	king of israel
+
+solomon	king after king-david
+
+gihon	river in genesis place of solomon in kings-book
+
+divine-presence	god here in story-world
+
+divine-withdrawal	god less here as story-time goes
+
+we-the-nameless	bible read with wordplay
+
+snh	seneh nahas hasen
+snh-names-hasen	snh name that names snh
+
+source	old text in later text @ [snh]
