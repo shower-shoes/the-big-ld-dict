@@ -1,0 +1,11 @@
+body { line-height: 1.48; }
+h1, h2 { line-height: 1.15; }
+a { color: inherit; text-decoration: underline; }
+.titlepage { margin-block: 2em; }
+.kicker { font-size: .9em; }
+.subtitle { font-size: 1.2em; }
+.dedication { font-style: italic; }
+dt { font-weight: bold; margin-block-start: .65em; }
+dd { margin-inline-start: 1.2em; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+th, td { padding: .2em .65em; text-align: start; vertical-align: top; }
