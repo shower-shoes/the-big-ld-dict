@@ -1,0 +1,85 @@
+# NSHhнη · YHWH
+
+yhwh
+nsh-owner-goal . nsh-ai-goal . nsh-story-goal .
+nsh-cli-help . nsh-tty-help .
+
+# Find a place, make a thing
+
+nsh-dot here . nsh-tilde home . nsh-at nsh-working-bookmark . nsh-slash root .
+nsh-files . nsh-directory-field . nsh-expand . nsh-enter-place .
+nsh-open-folder-as-root . nsh-back-to-workspace .
+nsh-add-name .
+nsh-civilized hns-bin hns-lib hns-etc .
+nsh-anarchic none . nsh-custom-place nsh-architecture .
+nsh-plain here . nsh-named-thing by name .
+hns-bin run . hns-lib hns-import . hns-etc read . nsh-all .
+nsh-places . nsh-enable-prefix . nsh-disable-prefix . nsh-find-names .
+nsh-name-command . nsh-load-prefixes . nsh-prefixes-var .
+nsh-add-prefix . nsh-del-prefix . nsh-import-name .
+nsh-root-bashrc . nsh-root-bashrc-override .
+nsh-unix-prefix-file . nsh-mobile-prefix-file .
+
+# Work · Hello
+
+nsh-open-desktop-example or nsh-open-tty-example .
+nsh-create-place-example . nsh-create-all-example . nsh-enable-example .
+nsh-load-prefixes .
+write nsh-hello-function . save . nsh-hello-example .
+
+# File
+
+hns-editor . hns-tab . save . nsh-autosave .
+source .
+nsh-source-view marks . nsh-reading-view meaning . nsh-live-preview both .
+nsh-conflict . look at nsh-original-file before save .
+nsh-file-reload . nsh-recovery-text .
+nsh-move-change . nsh-copy . nsh-move-multiselect . nsh-trash .
+nsh-filter . nsh-search .
+nsh-image . nsh-video . nsh-pdf . nsh-viewer . nsh-preview-option . nsh-share-file .
+
+# Shell
+
+nsh-terminal-pane host shell . nsh-initial yhwh shell .
+nsh-atomics . nsh-builtins . nsh-letters . nsh-logos .
+nsh-tile in nsh-script-grid . hns-pipe . nsh-run-in-shell .
+nsh-command-palette . nsh-keys-help . nsh-hotkeys . nsh-key-path .
+nsh-settings . nsh-shell-install . nsh-manage-bshrc .
+
+# Host
+
+nsh-desktop . nsh-three . nsh-sinammon . nsh-shaddai .
+nsh-obsidian nsh-vault .
+nsh-mobile nsh-app-files . nsh-android nsh-android-shared-files . nsh-ios nsh-ios-documents .
+nsh-pick-folder . nsh-host-rights . nsh-file-permission . nsh-covenant .
+
+# Talk with an agent
+
+open place . nsh-talk-to-yhwh .
+nsh-eternal in nsh-terminal-pane . nsh-shaddai-eternal in nsh-shaddai .
+nsh-settings choose hns-agent and permission .
+nsh-desktop-eternal-guide . nsh-mobile-eternal .
+hns-codex . nsh-install-codex . hns-path-env . nsh-codex-login . nsh-codex-resume .
+hns-lord . hns-claude .
+give hns-prompt . choose hns-approval .
+nsh-saved-conversations . nsh-samuel nsh-read-only .
+nsh-mobile-chat . nsh-desktop-chat-guide .
+
+# Story
+
+nsh-presence .
+nsh-genesis nsh-abe . nsh-exodus nsh-mo . nsh-samuel nsh-dave . nsh-yue nsh-josh .
+nsh-take-a-walk . nsh-inbox . nsh-night-letters . nsh-poke-yhwh . nsh-attachment .
+nsh-developer-mode nsh-all-emails .
+nsh-verses nsh-we-the-nameless .
+nsh-need-some-help . nsh-help-from-god . nsh-help-from-man .
+nsh-sinai-books . nsh-horeb-books . nsh-fan-mail .
+nsh-song . nsh-nietzsche-family-circus . nsh-new-human-school .
+nsh-offerings . nsh-email-draft . nsh-getting-root .
+
+# Give Work
+
+nsh-yhwh-gen . nsh-yhwh-ex . nsh-yhwh-code .
+nsh-yhwh-add . nsh-yhwh-ld . nsh-yhwh-lm . nsh-yhwh-mk .
+nsh-yhwh-do . nsh-review-workflow . nsh-record .
+nsh-probe . make one part work . hns-test . nsh-report .
