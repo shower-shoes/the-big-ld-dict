@@ -2,7 +2,7 @@
 
 PREFIX ?= $(HOME)/.global
 prefix := $(DESTDIR)$(PREFIX)
-SUDOCODE_REMOTE ?= https://github.com/thedynamiclinker/sudocode.git
+SUDOCODE_REMOTE ?= https://github.com/logos-demos/sudocode.git
 DICT_SOURCE ?= $(firstword $(wildcard \
 	../sudocode/usr/share/dict ../sudocode/compilation/usr/share/dict \
 	../../*/sudocode/usr/share/dict ../../*/sudocode/compilation/usr/share/dict))
@@ -14,8 +14,15 @@ PDF := build/dictionary.pdf
 ROOT_PDF := $(CURDIR)/the-big-ld-dict.pdf
 install_dir := $(prefix)/share/the-big-ld-dict
 install_pdf := $(install_dir)/$(notdir $(PDF))
+EDITIONS := alpha-omega standard-human-nature new-human-school human-nature-slang \
+	nsh seneh-nahas-hasen human-says-nonsense
+edition_target_books := book
+edition_target_ebooks := ebook
+edition_target_check := check
+edition_target_dict := dict
 
-.PHONY: compilation build pdf open open-pdf install develop clean uninstall
+.PHONY: compilation build pdf open open-pdf install develop clean uninstall \
+	books ebooks check dict website sync
 compilation:
 	@set -eu; \
 	if [ -d compilation ]; then exit 0; fi; \
@@ -45,6 +52,17 @@ pdf: build
 	@$(OPEN) "$(ROOT_PDF)"
 
 open open-pdf: pdf
+
+books ebooks check dict:
+	@set -e; for edition in $(EDITIONS); do \
+		$(MAKE) -C "books/$$edition" $(edition_target_$@); \
+	done
+
+website:
+	$(MAKE) -C books/human-says-nonsense website
+
+sync:
+	$(MAKE) -C books/alpha-omega sync
 
 install: build
 	install -DT -m 644 "$(PDF)" "$(install_pdf)"
