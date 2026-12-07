@@ -9,4 +9,4 @@ The guide describes the YHWH workspace as it runs today. Its shared reading and 
 - Key bindings and the host shell in the terminal app. [Shaddai](https://github.com/the-third-mountain/YHWH/blob/6b0663ebed6927687c01185843e820c95a12e18e/doc/tty.md)
 - Prompt, linking and review tools. [Installed command listing](https://github.com/the-third-mountain/YHWH/blob/6b0663ebed6927687c01185843e820c95a12e18e/etc/help.txt)
 
-`reading.txt` and `terms.tsv` are the source of the linked guide. The website build can also export `../YHWH/etc/nsh.json`, so YHWH can build and read its guide from its own checkout without requiring any of the other books.
+`reading.txt` and `terms.tsv` are the source of the linked guide. The website build can also export the guide to `etc/nsh.json` in the YHWH checkout, where the app bundles it for offline reading.

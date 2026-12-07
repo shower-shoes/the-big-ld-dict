@@ -17,7 +17,7 @@ Edit the linked reading in `etc/reading.txt`. Add each definition as a term ID, 
 
 Open the generated `etc/dict` as a folder root in YHWH. Each extensionless note has one headword and one or more definition lines. The wiki links use the actual filenames, with aliases for display. Plain lowercase IDs keep their names. IDs containing punctuation or other nonportable characters use an underscore followed by the UTF-8 hexadecimal form. For example, the less-than mark lives in `_3c`.
 
-`etc/imports` and the shared build tools are snapshots distributed with this edition. In the multi-repo workspace, refresh them using `make sync` from Alpha Omega. The edition's own reading and definitions stay in its local `etc`.
+`etc/imports` and the shared build tools are snapshots distributed with this edition. Run `make -C ../alpha-omega sync` to refresh them from the source editions.
 
 The website builds all seven readers into the same offline bundle. Its six entrance readings live in `etc/reading.txt`, and the portal layout lives in `src/portal.py` and `src/portal.css`.
 

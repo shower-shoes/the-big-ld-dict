@@ -23,22 +23,22 @@ SOURCE = PROJECT / "src"
 @dataclass(frozen=True)
 class Book:
     key: str
-    path: str
+    slug: str
     title: str
     short: str
     mark: str
     dedication: str = ""
 
 BOOKS = (
-    Book("alpha", "logos-demos/alpha-omega", "Logos Demos", "α Ω", "α Ω"),
-    Book("shn", "logos-demos/standard-human-nature", "Standard Human Nature", "SHN", "手",
+    Book("alpha", "alpha-omega", "Logos Demos", "α Ω", "α Ω"),
+    Book("shn", "standard-human-nature", "Standard Human Nature", "SHN", "手",
          "For John Tooby."),
-    Book("nhs", "shower-shoes/new-human-school", "New Human School", "NHS", "🍎🐍",
+    Book("nhs", "new-human-school", "New Human School", "NHS", "🍎🐍",
          "For Alan Turing."),
-    Book("hns", "worse-is-better/human-nature-slang", "Human Nature Slang", "HNS", ">_"),
-    Book("nsh", "the-third-mountain/nsh", "NSHhнη", "NSH", "山三"),
-    Book("snh", "the-old-books/seneh-nahas-hasen", "Seneh · Nahas · Hasen", "SNH", "סנה"),
-    Book("hsn", "yhwhs-sacred-landfill/human-says-nonsense", "Humans, Science, Nature", "HSN", "⋮"),
+    Book("hns", "human-nature-slang", "Human Nature Slang", "HNS", ">_"),
+    Book("nsh", "nsh", "NSHhнη", "NSH", "山三"),
+    Book("snh", "seneh-nahas-hasen", "Seneh · Nahas · Hasen", "SNH", "סנה"),
+    Book("hsn", "human-says-nonsense", "Humans, Science, Nature", "HSN", "⋮"),
 )
 BOOK = {book.key: book for book in BOOKS}
 IMPORTS = {
@@ -691,11 +691,10 @@ def export_dictionary(lexicon, key):
 
 
 def sync_projects():
-    workspace = PROJECT.parent.parent
-    projects = {book.key: workspace / book.path for book in BOOKS}
+    projects = {book.key: PROJECT.parent / book.slug for book in BOOKS}
     for key, project in projects.items():
         if (project / "etc/edition").read_text(encoding="utf-8").strip() != key:
-            raise BookError(f"expected the {key} checkout at {project}")
+            raise BookError(f"expected the {key} edition at {project}")
 
     shared = ("src/book.py", "src/publishing.py", "src/print.tex", "src/epub.css", "src/ld.svg", "bin/book")
     shared += tuple(f"src/{name}" for name in ASSETS)
@@ -721,12 +720,6 @@ def sync_projects():
                 if (source / name).is_file():
                     write(project / "etc/imports" / key / name, (source / name).read_bytes())
         print(f"Updated build tools and imported vocabulary in {project}")
-    playground = workspace / "yhwhs-sacred-landfill/super-human-nonsense"
-    if (playground / "scripts/reader.py").is_file():
-        sources = {key: project / "etc" for key, project in projects.items()}
-        graph = graph_export(Lexicon(sources, set(sources)))
-        write(playground / "etc/graph.json", graph.encode())
-        print(f"Updated shared dictionary snapshot in {playground}")
 
 
 def main():
@@ -749,7 +742,7 @@ def main():
             raise BookError(f"{etc / 'edition'}: unknown edition {key}")
         if args.command == "sync":
             if key != "alpha":
-                raise BookError("sync from the Alpha Omega checkout")
+                raise BookError("sync from the Alpha Omega edition")
             sync_projects()
             return 0
         if args.app and key not in ("nsh", "hsn"):
@@ -769,7 +762,7 @@ def main():
         elif args.command in ("book", "ebook"):
             from publishing import build_epub, build_pdf
             extension, build = ("pdf", build_pdf) if args.command == "book" else ("epub", build_epub)
-            output = args.output.resolve() if args.output else PROJECT / f"build/{Path(book.path).name}.{extension}"
+            output = args.output.resolve() if args.output else PROJECT / f"build/{book.slug}.{extension}"
             build(book, lexicon, output, logo=SOURCE / "ld.svg", notes=notes_source(etc),
                   witnesses=witnesses if key == "alpha" else None)
             print(output)

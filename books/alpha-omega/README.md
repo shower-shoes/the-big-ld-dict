@@ -23,7 +23,7 @@ Alpha Omega also uses Noto Sans Arabic, Coptic, Runic, Old Italic, Imperial Aram
 
 The alphabet and language layers, concordance, and three source witnesses live in `etc`. The source archive includes every original Big LD Dict text. The PDF attaches the complete archive. The EPUB includes each witness in a readable appendix. The website offers the source texts and concordance together.
 
-The Alpha Omega `src` directory is the canonical shared builder. In the multi-repo workspace, `make sync` refreshes the shared build tools and imported vocabulary in all six companions. Commit those snapshots with a changed edition when publishing its source. Each companion can then rebuild from its own checkout.
+The Alpha Omega `src` directory is the canonical shared builder. Run `make sync` here to refresh the shared build tools and imported vocabulary in the six companion editions. Commit those snapshots alongside the source changes.
 
 Use `./bin/book trace before` to print the ordered definitions behind a single term.
 
@@ -35,4 +35,4 @@ A userspace book can append a sense to a word it imports. Put the same ID, a tab
 
 A userspace checkout also reads `etc/packages/*.tsv` in filename order. Each row in a package gets its own tag, such as `@ [field.notes]`. Use a package name made of letters, digits, dots, underscores or hyphens. Packages can contribute words and append senses. A book sees its own packages and the scopes of the editions it imports.
 
-The same lines appear in `make dict` and in the linked site, print book and ebook. To compare senses across all six built-in scopes, open `source` in Human Says Nonsense or Super Human Nonsense. `make sync` refreshes both websites from the shared graph.
+The same lines appear in `make dict` and in the linked site, print book and ebook. Build the linked site for all seven editions with `make -C ../human-says-nonsense website` after syncing the sources.
