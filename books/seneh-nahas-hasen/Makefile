@@ -8,7 +8,7 @@ PDF := build/seneh-nahas-hasen.pdf
 .PHONY: all website book pdf open-pdf ebook dict check serve
 all: website
 
-website book ebook dict check:
+website book dict check:
 	$(READER) $@
 
 pdf: book
@@ -18,3 +18,5 @@ open-pdf: pdf
 
 serve: website
 	$(PYTHON) -m http.server "$(PORT)" --bind "$(BIND)" --directory dist
+
+include ../publish.mk

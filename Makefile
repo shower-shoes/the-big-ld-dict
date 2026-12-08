@@ -10,6 +10,8 @@ OPEN ?= xdg-open
 PYTHON ?= python3
 PANDOC ?= pandoc
 LATEXMK ?= latexmk
+BOOK_RELEASE ?= $(or $(firstword $(wildcard $(ROOT)/bin/book-release ../../../bin/book-release)),src/root-enterprise/bin/book-release)
+PUBLISH_EBOOK ?= 1
 PDF := build/dictionary.pdf
 ROOT_PDF := $(CURDIR)/the-big-ld-dict.pdf
 install_dir := $(prefix)/share/the-big-ld-dict
@@ -22,7 +24,7 @@ edition_target_check := check
 edition_target_dict := dict
 
 .PHONY: compilation build pdf open open-pdf install develop clean uninstall \
-	books ebooks check dict website sync
+	books ebooks check dict website sync manuscript publish ebook
 compilation:
 	@set -eu; \
 	if [ -d compilation ]; then exit 0; fi; \
@@ -41,11 +43,23 @@ compilation:
 	mv -nT -- "$$temporary/dict" compilation; \
 	test -d compilation
 
-build: compilation
+manuscript: compilation
 	@mkdir -p build
 	$(PYTHON) assemble.py compilation build/entries.md build/unresolved-links.md
+
+build: manuscript
 	$(PANDOC) --from=markdown-raw_html --to=latex --top-level-division=chapter --lua-filter=atomic.lua --output=build/entries.tex build/entries.md
 	$(LATEXMK) -lualatex -interaction=nonstopmode -halt-on-error -outdir=build dictionary.tex
+
+src/root-enterprise/bin/book-release:
+	git clone --depth=1 --branch master https://github.com/thedynamiclinker/the-root-enterprise.git src/root-enterprise
+
+publish: build $(BOOK_RELEASE) $(if $(filter-out 0,$(PUBLISH_EBOOK)),ebook)
+	"$(BOOK_RELEASE)" vectorize "$(PDF)" build/publish/dictionary.pdf
+
+ebook: manuscript $(BOOK_RELEASE)
+	{ printf '# Preface\n\n'; cat build/entries.md; } > build/ebook.md
+	"$(BOOK_RELEASE)" ebook build/ebook.md build/publish/dictionary.epub --metadata 'title=The Big LD Dict' --metadata lang=en
 
 pdf: build
 	cp -- "$(PDF)" "$(ROOT_PDF)"

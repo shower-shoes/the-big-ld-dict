@@ -8,6 +8,11 @@ Sudocode checkout when it has `usr/share/dict`, or fetches that directory
 from GitHub. Set `DICT_SOURCE` to use a different dictionary directory or
 `SUDOCODE_REMOTE` to select a different Git remote.
 
+`make publish` builds a print proof with outlined fonts and a validated EPUB
+under `build/publish/`. Use `make ebook` for the EPUB or
+`make publish PUBLISH_EBOOK=0` for the print proof. The print proof requires
+Ghostscript, qpdf and Poppler. The ebook requires Pandoc and EPUBCheck.
+
 `make install` copies the PDF to `$PREFIX/share/the-big-ld-dict`.
 `make develop` links the PDF from the checkout. `make uninstall` removes
 the installed PDF, and `make clean` removes the local build outputs.
@@ -35,4 +40,5 @@ The prefix defaults to `~/.global`.
 | `make sync` | Updated shared build tools and vocabulary imports for the seven editions |
 
 Build an individual edition with its own Makefile, for example
-`make -C books/new-human-school book`.
+`make -C books/new-human-school publish`. Each edition writes its outlined PDF
+under its own `build/publish/` and its EPUB under `build/`.
