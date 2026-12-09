@@ -1,10 +1,10 @@
-BOOK_RELEASE ?= $(or $(firstword $(wildcard $(ROOT)/bin/book-release ../../../../../bin/book-release)),../../src/root-enterprise/bin/book-release)
+BOOK_RELEASE ?= $(or $(firstword $(wildcard $(ROOT)/src/logos-demos/logos-demos/bin/book-release ../../../../logos-demos/logos-demos/bin/book-release)),../../src/logos-demos/bin/book-release)
 PUBLISH_EBOOK ?= 1
 EDITION := $(notdir $(CURDIR))
 
 .PHONY: publish ebook
-../../src/root-enterprise/bin/book-release:
-	$(MAKE) -C ../.. src/root-enterprise/bin/book-release
+../../src/logos-demos/bin/book-release:
+	$(MAKE) -C ../.. src/logos-demos/bin/book-release
 
 publish: book $(BOOK_RELEASE) $(if $(filter-out 0,$(PUBLISH_EBOOK)),ebook)
 	"$(BOOK_RELEASE)" vectorize "build/$(EDITION).pdf" "build/publish/$(EDITION).pdf"
