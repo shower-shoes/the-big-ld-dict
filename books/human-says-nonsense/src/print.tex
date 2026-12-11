@@ -61,8 +61,12 @@
 {\normalfont\fontsize{35}{39}\selectfont\raggedright @@TITLE@@\par}
 \vspace{.15in}
 {\large\color{accent} @@SUBTITLE@@\par}
-\vspace{.42in}
-{\fontsize{54}{58}\selectfont @@MARK@@\par}
+% Anchor the mark below the centered proof watermark.
+\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=west,inner sep=0pt] at
+    ([xshift=.68in,yshift=-.65\paperheight]current page.north west)
+    {\fontsize{54}{58}\selectfont @@MARK@@};
+\end{tikzpicture}\par
 \vfill
 {\large The Nameless\par}
 @@DEDICATION@@

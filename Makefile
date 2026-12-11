@@ -2,10 +2,11 @@
 
 PREFIX ?= $(HOME)/.global
 prefix := $(DESTDIR)$(PREFIX)
-SUDOCODE_REMOTE ?= https://github.com/logos-demos/sudocode.git
+SUDOCODE_REMOTE ?= https://github.com/thedynamiclinker/the-book-of-users.git
 DICT_SOURCE ?= $(firstword $(wildcard \
-	../sudocode/usr/share/dict ../sudocode/compilation/usr/share/dict \
-	../../*/sudocode/usr/share/dict ../../*/sudocode/compilation/usr/share/dict))
+	../the-book-of-users/usr/share/dict \
+	../../thedynamiclinker/the-book-of-users/usr/share/dict \
+	../../logos-demos/sudocode/mnt/user/usr/share/dict))
 OPEN ?= xdg-open
 PYTHON ?= python3
 PANDOC ?= pandoc
@@ -33,10 +34,10 @@ compilation:
 	trap 'exit 1' HUP INT TERM; \
 	source="$(DICT_SOURCE)"; \
 	if [ -z "$$source" ]; then \
-		GIT_TERMINAL_PROMPT=$${GIT_TERMINAL_PROMPT:-0} git clone --depth=1 --filter=blob:none --sparse -- "$(SUDOCODE_REMOTE)" "$$temporary/sudocode"; \
-		git -C "$$temporary/sudocode" sparse-checkout set usr/share/dict compilation/usr/share/dict; \
-		source="$$temporary/sudocode/usr/share/dict"; \
-		if [ ! -d "$$source" ]; then source="$$temporary/sudocode/compilation/usr/share/dict"; fi; \
+		GIT_TERMINAL_PROMPT=$${GIT_TERMINAL_PROMPT:-0} git clone --depth=1 --filter=blob:none --sparse -- "$(SUDOCODE_REMOTE)" "$$temporary/users"; \
+		git -C "$$temporary/users" sparse-checkout set usr/share/dict compilation/usr/share/dict; \
+		source="$$temporary/users/usr/share/dict"; \
+		if [ ! -d "$$source" ]; then source="$$temporary/users/compilation/usr/share/dict"; fi; \
 	fi; \
 	if [ ! -d "$$source" ]; then printf 'Dictionary source directory missing: %s\n' "$$source" >&2; exit 1; fi; \
 	cp -a -- "$$source" "$$temporary/dict"; \

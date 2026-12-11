@@ -3,10 +3,12 @@
 Run `make build` to produce `build/dictionary.pdf` with Python, Pandoc,
 LuaLaTeX, and latexmk. `make` also opens the PDF.
 
-The dictionary entries come from Sudocode. `make compilation` uses a nearby
-Sudocode checkout when it has `usr/share/dict`, or fetches that directory
-from GitHub. Set `DICT_SOURCE` to use a different dictionary directory or
-`SUDOCODE_REMOTE` to select a different Git remote.
+The dictionary entries come from `usr/share/dict` in The Book of Users.
+`make compilation` uses a nearby vault checkout or Sudocode's `mnt/user`
+clone when available. Otherwise it fetches the directory from GitHub.
+Set `DICT_SOURCE` to use a different dictionary directory or
+`SUDOCODE_REMOTE` to select a different Git remote. An existing `compilation/`
+directory is reused as a local snapshot.
 
 `make publish` builds a print proof with outlined fonts and a validated EPUB
 under `build/publish/`. Use `make ebook` for the EPUB or
